@@ -1,88 +1,129 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>朝のインサイト (2026年12月05日)</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>朝のインサイト - 2026年12月06日</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <style>
+    header {
+      margin-top: 2rem;
+      margin-bottom: 2rem;
+      border-bottom: 2px solid var(--pico-primary);
+      padding-bottom: 1rem;
+    }
+    .weather-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      align-items: center;
+    }
+    .weather-item {
+      text-align: center;
+      padding: 0.5rem;
+      background: var(--pico-card-background-color);
+      border-radius: var(--pico-border-radius);
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.5rem;
+      font-size: 0.8rem;
+      border-radius: 4px;
+      margin-bottom: 0.5rem;
+    }
+  </style>
 </head>
 <body>
-    <main class="container">
-        <header>
-            <h1>☀️ 朝のインサイト (2026年12月05日)</h1>
-            <p><small>北海道の地域経済と金融ビジネスを見据える内定者向けデイリーレポート</small></p>
-        </header>
+  <main class="container">
+    <header>
+      <h1>☀️ 朝のインサイト (2026年12月06日)</h1>
+      <p><small>北海道の地方銀行 内定者向けモーニングブリーフィング</small></p>
+    </header>
 
-        <section>
-            <article>
-                <header><strong>📍 本日の道内天候・概況</strong></header>
-                <div class="grid">
-                    <div><strong>天気:</strong> 小雨</div>
-                    <div><strong>最高気温:</strong> 2.45℃</div>
-                    <div><strong>最低気温:</strong> 2.45℃</div>
-                </div>
-                <footer>
-                    <small>路面凍結やシャーベット状の足元に注意が必要です。外出時や店舗訪問の際は時間に余裕を持って行動しましょう。</small>
-                </footer>
-            </article>
-        </section>
+    <!-- 天気セクション -->
+    <article>
+      <header>
+        <strong>📍 本日の道内気象概況</strong>
+      </header>
+      <div class="weather-grid">
+        <div class="weather-item">
+          <small>空模様</small>
+          <h4>☁️ 曇りがち</h4>
+        </div>
+        <div class="weather-item">
+          <small>最高気温</small>
+          <h4 style="color: #e53935;">0.79℃</h4>
+        </div>
+        <div class="weather-item">
+          <small>最低気温</small>
+          <h4 style="color: #1e88e5;">-1.14℃</h4>
+        </div>
+      </div>
+      <footer style="margin-top: 1rem;">
+        <small>路面の凍結（ブラックアイスバーン）が懸念される気温域です。外訪活動や顧客訪問時の安全運転・足元注意が欠かせない季節です。</small>
+      </footer>
+    </article>
 
-        <section>
-            <h2>厳選ビジネスニュース</h2>
+    <!-- ニュース解説 1 -->
+    <article>
+      <h3>旅先でレンタカーが借りられない……マイナ免許証のみのデメリットと約7割が「2枚もち」を選ぶ切実な理由</h3>
+      
+      <b>ロジカル要約</b>
+      <ul>
+        <li><strong>背景/経緯：</strong>マイナ免許証の導入・普及が進む一方、読み取り機器の未整備など民間事業者の対応遅れが表面化している。</li>
+        <li><strong>事象：</strong>旅先のレンタカー店等で確認端末がない場合、マイナ免許証単体では本人確認や貸渡手続きがスムーズに行えず、約7割の利用者が従来の免許証との「2枚持ち」を選択している。</li>
+        <li><strong>結果/影響：</strong>利便性向上を狙ったデジタル移行期特有の摩擦が生じており、観光客の受け入れ現場や窓口業務における運用の二重化が定着している。</li>
+      </ul>
 
-            <!-- 記事1 -->
-            <article>
-                <h3>新築平均1億3613万円…世帯年収1500万円のパワーカップルでも都心・湾岸のマンションに手が届かない理由</h3>
-                <p><b>ロジカル要約</b></p>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 資材高・人件費高騰・都心用地の希少化が重なり、都市部マンション価格の高騰が長期化している。</li>
-                    <li><strong>事象:</strong> 首都圏新築平均が1億3,000万円を超え、高所得とされる年収1,500万円の共働き世帯でも借入限度や返済負担の観点から一次取得が困難な水準に達している。</li>
-                    <li><strong>結果/影響:</strong> 郊外物件や中古リノベーションへの需要シフト、ペアローン活用に伴う将来的な金利上昇リスクへの懸念が高まっている。</li>
-                </ul>
-                <p><b>地銀視点の深掘り</b></p>
-                <p>
-                    この現象は首都圏に限らず、再開発が進む札幌市中心部や北広島・新札幌エリアでも顕著です。地銀の基幹商品である住宅ローン提案において、単に融資限度額を引き上げるだけでなく、将来の金利ある世界を見据えたライフプラン設計力（返済比率の適正化や長期固定金利の案内）が顧客からの信頼獲得に直結します。近郊ベッドタウンでの宅地開発融資やリノベーションローンの提案切り口としても押さえておきたいテーマです。
-                </p>
-                <a href="https://news.yahoo.co.jp/articles/884ba2fba247d562e497520d8e76b932fb293344?source=rss" role="button" class="outline">続きを読む</a>
-            </article>
+      <b>地銀視点の深掘り</b>
+      <p>
+        北海道観光の生命線であるレンタカー業界や宿泊事業者において、DX投資のコスト負担とオペレーションの混乱が課題となっています。銀行員として、設備投資向け融資やIT導入補助金の伴走支援が提案できる好機です。また、店頭窓口での口座開設時における本人確認手順の周知や、冬の観光客誘致に奔走する取引先とのタイムリーな情報共有ネタとしても有用です。
+      </p>
 
-            <!-- 記事2 -->
-            <article>
-                <h3>新NISAで月30万円、オルカンではなくNASDAQ100と米国半導体へ…年収1,000万円の会社を辞めた投資家の運用方針</h3>
-                <p><b>ロジカル要約</b></p>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 新NISA拡充以降、インデックスファンド等による個人投資家の長期積立投資が定着・多様化。</li>
-                    <li><strong>事象:</strong> 王道とされる全世界株式（オルカン）だけでなく、より高いリターンを狙って米国テックや半導体セクターなど特定分野への集中投資を選ぶ層が増加。</li>
-                    <li><strong>結果/影響:</strong> リスク許容度の違いにより資産形成スタンスの二極化が進み、相場急変時のボラティリティに対するリスク管理の重要性が再認識されている。</li>
-                </ul>
-                <p><b>地銀視点の深掘り</b></p>
-                <p>
-                    メガバンクやネット証券との競争が激しいリテール（個人向け資産運用相談）部門において、若年・ミドル層の顧客はすでに高度な投資情報を持っています。「預金から投資へ」を推進する地銀窓口では、単なる商品紹介にとどまらず、ポートフォリオ全体の分散効果や下落局面での防衛策など、対面ならではの安心感を提供できるかが問われます。リテール営業の現場で顧客と深い信頼関係を築くための格好の対話材料です。
-                </p>
-                <a href="https://news.yahoo.co.jp/articles/5d210acc4fa7a3a2c2ff19f4fc4b516367791426?source=rss" role="button" class="outline">続きを読む</a>
-            </article>
+      <a href="https://news.yahoo.co.jp/articles/f80195863033fdc4050733bb68b491bd34f5a584?source=rss" role="button" class="outline">続きを読む</a>
+    </article>
 
-            <!-- 記事3 -->
-            <article>
-                <h3>にんにく約1玉分を使った焼肉丼やパスタ、総重量550gのG系まぜそばも!セブン-イレブン『欲望のままに 背徳メシフェア』</h3>
-                <p><b>ロジカル要約</b></p>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 物価高に伴う節約志向の一方で、「メリハリ消費」として一時的な背徳感や満足感を求める消費トレンドが顕在化。</li>
-                    <li><strong>事象:</strong> 大手コンビニが、にんにく大量使用や大盛り・高カロリーを前面に押し出したインパクト重視の期間限定フェアを展開。</li>
-                    <li><strong>結果/影響:</strong> コストパフォーマンスだけでなく「体験価値」を重視した商品企画が若年層や単身層を中心に話題化し、来店頻度や客単価向上に寄与。</li>
-                </ul>
-                <p><b>地銀視点の深掘り</b></p>
-                <p>
-                    食産業を強みとする北海道において、中食・外食企業や道内食品加工メーカーの動向は法人取引先支援の重要ファクターです。節約志向下でも「突き抜けたコンセプト」であれば単価アップや集客が可能である好例であり、地元飲食チェーンや加工食品メーカーの販路拡大・商品企画の壁打ち相手として担当者が提案できる余地が豊富にあります。道産豚肉やニンニク、小麦の加工・卸企業との会話ネタとしても有効です。
-                </p>
-                <a href="https://news.yahoo.co.jp/articles/464d106412f40ba77ca9b8e1041c26723bb01bd2?source=rss" role="button" class="outline">続きを読む</a>
-            </article>
-        </section>
+    <!-- ニュース解説 2 -->
+    <article>
+      <h3>ねんきん定期便に載っていない「隠れ年金」が受け取れる？ 定年間近の会社員が年金事務所で初めて聞いた驚きの盲点</h3>
+      
+      <b>ロジカル要約</b>
+      <ul>
+        <li><strong>背景/経緯：</strong>年金制度の複雑化や過去の企業年金・厚生年金基金の統廃合により、通常の「ねんきん定期便」には網羅されない受給権利が存在する。</li>
+        <li><strong>事象：</strong>定年間近の会社員が年金事務所や企業年金連合会等で確認して初めて受給可能な「隠れ年金（代行部分や企業年金等）」に気づく事例が多発している。</li>
+        <li><strong>結果/影響：</strong>受給漏れを防ぐための能動的な確認ニーズが高まる一方、老後資金計画全体の見直しや資産管理の重要性が再認識されている。</li>
+      </ul>
 
-        <footer>
-            <hr>
-            <p><small>&copy; 2026 北海道地方銀行 内定者育成支援プログラム</small></p>
-        </footer>
-    </main>
+      <b>地銀視点の深掘り</b>
+      <p>
+        地方銀行の最重要ミッションの一つである「年金受給口座の指定獲得」や「退職金運用相談」に直結する話題です。定年を迎えるシニア層との面談において、「隠れ年金の確認はお済みですか？」という一言は高い付加価値を提供し、信頼構築のフックになります。遺族年金や加給年金とあわせた総合的なライフプランニング提案へ繋げるための強力な営業トークとなります。
+      </p>
+
+      <a href="https://news.yahoo.co.jp/articles/b882145908f9b90e5f02c19b9eb28a32b67f1dbd?source=rss" role="button" class="outline">続きを読む</a>
+    </article>
+
+    <!-- ニュース解説 3 -->
+    <article>
+      <h3>ホンダ「ヴェゼル」に待望の新モデルが登場！ 新型「トレイルスポーツ」と進化した「RS」が12月発売へ…注目の新装備も</h3>
+      
+      <b>ロジカル要約</b>
+      <ul>
+        <li><strong>背景/経緯：</strong>コンパクトSUV市場の競争激化を受け、ホンダの人気車種「ヴェゼル」がアウトドア志向の「トレイルスポーツ」および走行性能を高めた「RS」を投入。</li>
+        <li><strong>事象：</strong>降雪路や悪路走破性を重視した専用装備・サスペンションチューニングを施し、冬期・寒冷地需要もターゲットにしたモデルラインナップを拡充。</li>
+        <li><strong>結果/影響：</strong>冬のボーナス商戦および年度末決算期に向けた新車販売の起爆剤として期待され、新車流通と関連市場の活性化が見込まれる。</li>
+      </ul>
+
+      <b>地銀視点の深掘り</b>
+      <p>
+        公共交通機関の限られた北海道では自家用車（特に4WD・SUV）は必需品であり、個人向けマイカーローンの主力推進分野です。提携自動車ディーラーへの訪問時、新型ヴェゼルの引き合い状況をヒアリングすることで関係性を深められます。また、ボーナス時期の買い替え需要を捉えた特別金利キャンペーンの案内や、購入を検討する顧客への資金計画提案に即座に活用できます。
+      </p>
+
+      <a href="https://news.yahoo.co.jp/articles/ac4d8f30039aa839d80c391eb487d79d54ce7040?source=rss" role="button" class="outline">続きを読む</a>
+    </article>
+
+    <footer style="text-align: center; margin-top: 3rem; padding: 1rem 0; border-top: 1px solid var(--pico-muted-border-color);">
+      <small>© 2026 Hokkaido Regional Banking Morning Briefing. All rights reserved.</small>
+    </footer>
+  </main>
 </body>
 </html>
