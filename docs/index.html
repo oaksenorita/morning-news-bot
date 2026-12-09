@@ -3,117 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>朝のインサイト - 2026年12月08日</title>
+    <title>朝のインサイト - 2026年12月09日</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
-    <style>
-        header {
-            margin-bottom: 2rem;
-            border-bottom: 2px solid var(--pico-primary);
-            padding-bottom: 1rem;
-        }
-        .weather-card {
-            background-color: var(--pico-card-background-color);
-            margin-bottom: 2rem;
-        }
-        .weather-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 1rem;
-            margin-top: 0.5rem;
-        }
-        .weather-item {
-            text-align: center;
-            padding: 0.75rem;
-            background: var(--pico-background-color);
-            border-radius: var(--pico-border-radius);
-        }
-        .weather-value {
-            font-size: 1.25rem;
-            font-weight: bold;
-        }
-        article {
-            margin-bottom: 2rem;
-        }
-    </style>
 </head>
 <body>
     <main class="container">
-        <header>
-            <h1>☀️ 朝のインサイト (2026年12月08日)</h1>
-            <p><small>北海道の地方銀行 内定者向けデイリーレポート | 金融経済の潮流と地域ビジネスのヒント</small></p>
+        <header style="margin-bottom: 2rem;">
+            <h1>☀️ 朝のインサイト (2026年12月09日)</h1>
+            <p><small>北海道の未来を担う内定者のための、毎朝のビジネス＆地域経済ブリーフィング</small></p>
         </header>
 
-        <!-- 天気情報 -->
-        <article class="weather-card">
+        <!-- 天気情報セクション -->
+        <article>
             <header>
-                <strong>📍 本日の道内気象状況</strong>
+                <strong>📍 本日の北海道エリアの天候</strong>
             </header>
-            <div class="weather-grid">
-                <div class="weather-item">
-                    <div>天候</div>
-                    <div class="weather-value">☁️ 厚い雲</div>
-                </div>
-                <div class="weather-item">
-                    <div>最高気温</div>
-                    <div class="weather-value">-0.33℃</div>
-                </div>
-                <div class="weather-item">
-                    <div>最低気温</div>
-                    <div class="weather-value">-0.33℃</div>
-                </div>
+            <div class="grid">
+                <div><strong>天気:</strong> 弱いにわか雪 ❄️</div>
+                <div><strong>最高気温:</strong> -0.88℃</div>
+                <div><strong>最低気温:</strong> -1.14℃</div>
             </div>
-            <footer>
-                <small>終日氷点下の「真冬日」となる厳しい冷え込みです。路面の凍結や降雪による交通障害に注意し、防寒対策を徹底してください。</small>
+            <footer style="margin-top: 0.5rem;">
+                <small>路面凍結（ブラックアイスバーン）が懸念される真冬日です。外出時や店舗訪問時の移動には十分ご注意ください。</small>
             </footer>
         </article>
 
-        <!-- ニュース解説1 -->
-        <article>
-            <h3>英ロイズ銀行、トークン化預金・MMF対応ウォレット提供開始、FCA登録も</h3>
-            <b>ロジカル要約</b>
-            <ul>
-                <li><strong>背景/経緯:</strong> 伝統的金融機関において、ブロックチェーン技術を活用した資産のトークン化（RWA）や決済効率化の需要が急速に拡大。</li>
-                <li><strong>事象:</strong> 英国大手ロイズ銀行が、英金融行動監視機構（FCA）への登録を完了し、トークン化預金およびマネー・マーケット・ファンド（MMF）に対応した専用ウォレットの提供を開始。</li>
-                <li><strong>結果/影響:</strong> 24時間365日の即時決済や資金効率化が実現。メガバンク発のコンプライアンスに準拠したデジタル資産基盤として、国際的な銀行業務のDX化を加速させる見込み。</li>
-            </ul>
-            <b>地銀視点の深掘り</b>
-            <p>
-                「預金のトークン化」はメガバンクや海外勢の遠い話に見えますが、将来的に地域金融機関の法人決済や資金移動インフラを根本から変革する可能性を秘めています。内定者の皆さんは、現行の為替・決済システム（全銀ネット等）の仕組みを理解すると同時に、ブロックチェーン技術が預金・決済ビジネスにどのような付加価値（即時性・スマートコントラクトによる条件付き決済等）をもたらすのかを注視しておくと、入行後のDX推進や企画提案で一歩リードした視点を持てます。
-            </p>
-            <a href="https://news.yahoo.co.jp/articles/b477c6faa45178229b96de42c23c5706306127c1?source=rss" role="button" class="outline">続きを読む</a>
-        </article>
+        <section>
+            <h2>📰 今日の厳選経済・ビジネスニュース</h2>
 
-        <!-- ニュース解説2 -->
-        <article>
-            <h3>JR東の新たな夜行列車「ルナ・アズール」、2027年4月16日デビュー！ 品川～青森間3万1000円から</h3>
-            <b>ロジカル要約</b>
-            <ul>
-                <li><strong>背景/経緯:</strong> 観光スタイルの多様化と体験価値重視の旅行需要の高まりを背景に、単なる移動手段を超えた高付加価値な夜行列車の新設が検討されていた。</li>
-                <li><strong>事象:</strong> JR東日本が品川〜青森間を結ぶ新たな夜行列車「ルナ・アズール」の運行概要を発表。2027年4月16日より片道3万1000円から運行開始予定。</li>
-                <li><strong>結果/影響:</strong> 首都圏と北東北を結ぶ新たな観光動線が形成され、富裕層やインバウンドを含む観光客の誘致・地域経済活性化が期待される。</li>
-            </ul>
-            <b>地銀視点の深掘り</b>
-            <p>
-                青森終着の観光夜行列車は、津軽海峡フェリーや北海道新幹線を介した「道南・函館エリア」への観光客流入を後押しする絶好のビジネスチャンスです。道内の観光・宿泊業や飲食業、一次産業の取引先に対し、「首都圏からの新たな送客ルートを活用した周遊プラン」や「滞在延長につながる体験型コンテンツの企画」などを提案・ディスカッションする際の有益な情報になります。「2027年の運行開始に向けて、道南エリアの受入態勢をどう整えるか」という対話の切り口として活用できます。
-            </p>
-            <a href="https://news.yahoo.co.jp/articles/92b13574fadbdb20ccadf57c2e32fe624399d506?source=rss" role="button" class="outline">続きを読む</a>
-        </article>
+            <!-- 記事1: 三井物産 社長交代 -->
+            <article>
+                <h3>三井物産が社長交代、堀健一氏は会長へ　天然ガス畑の山口賢一郎氏が2027年4月に就任</h3>
+                <b>ロジカル要約</b>
+                <ul>
+                    <li><strong>背景/経緯:</strong> 脱炭素化とエネルギー安定供給のバランス（エネルギー・トランジション）が世界的な経営課題となる中、商社大手各社で次世代リーダーへの移行が進む。</li>
+                    <li><strong>事象:</strong> 三井物産は、天然ガス・LNG分野での実績が豊富な山口賢一郎氏が2027年4月に新社長に就任し、現社長の堀健一氏が代表権のある会長に就くトップ人事を発表。</li>
+                    <li><strong>結果/影響:</strong> 地政学リスクに伴うエネルギー調達の重要性が再認識される中、天然ガス・次世代クリーンエネルギー領域への投資・開発戦略が一段と加速する見込み。</li>
+                </ul>
+                <b>地銀視点の深掘り</b>
+                <p>
+                    北海道は石狩湾新港をはじめとするLNG受入・供給拠点や、洋上風力・バイオマスなど脱炭素エネルギーの一大供給ポテンシャルを有しています。大手商社のリーダーシップが「天然ガス・エネルギー転換」に強い布陣へと刷新される動きは、道内におけるエネルギー関連プロジェクトや地域インフラ投資の呼び込み、ひいては地銀のプロジェクトファイナンスや地元サプライヤー支援の機会に直結します。地元企業経営者とも「エネルギー調達コストの見通しと再エネ投資」をテーマに有益な意見交換ができるトピックです。
+                </p>
+                <a href="https://news.yahoo.co.jp/articles/7253a57305885af07bdafc35ff092c63177c393b?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+            </article>
 
-        <!-- ニュース解説3 -->
-        <article>
-            <h3>アブダビのdroplinked、アバランチ上で越境貿易金融インフラ立ち上げ</h3>
-            <b>ロジカル要約</b>
-            <ul>
-                <li><strong>背景/経緯:</strong> 中小企業の国際貿易における信用状（L/C）発行や書類審査の手続きは煩雑で、決済遅延や高コストが課題となっていた。</li>
-                <li><strong>事象:</strong> アブダビのdroplinked社が、高速・安価なブロックチェーン「アバランチ（Avalanche）」基盤上で、越境貿易金融（サプライチェーン・ファイナンス）インフラを正式発表。</li>
-                <li><strong>結果/影響:</strong> 貿易書類の電子化と決済の自動照合が実現し、中小企業でも低コストかつ迅速に海外取引へ参入可能な環境が整備された。</li>
-            </ul>
-            <b>地銀視点の深掘り</b>
-            <p>
-                北海道の基幹産業である農業・水産業や食品加工業において、海外市場（アジア・中東等）への輸出展開は重要戦略の一つです。しかし、道内の中小企業では外為手続きのノウハウや貿易金融の与信確保がボトルネックとなるケースが少なくありません。分散型台帳を活用した低コストな貿易金融基盤の普及は、将来的に地銀が仲介する海外販路開拓支援や外為取引サービスのあり方に直結します。「取引先企業の販路拡大を金融面からどうサポートするか」という広い視野を養う好材料です。
-            </p>
-            <a href="https://news.yahoo.co.jp/articles/7dad070cc19a683b7ee4ecadf1d085c843249fcc?source=rss" role="button" class="outline">続きを読む</a>
-        </article>
+            <!-- 記事2: ロボットへのサイバー攻撃防止技術 -->
+            <article>
+                <h3>ネットから現実へ広がる脅威　ロボットへのサイバー攻撃防ぐ技術　富士通が公開</h3>
+                <b>ロジカル要約</b>
+                <ul>
+                    <li><strong>背景/経緯:</strong> 工場、物流拠点、農業、医療などの現場で産業用ロボットや自律搬送車のIoT化が進展する一方、フィジカル空間の機械を遠隔で乗っ取るサイバー脅威が急増。</li>
+                    <li><strong>事象:</strong> 富士通が、外部ネットワークからロボットへの不正アクセスや異常な動作指示を検知・防御する先進セキュリティ技術を新たに公開。</li>
+                    <li><strong>結果/影響:</strong> 物理的な設備破損や作業員の人的被害を防ぎ、スマートファクトリーや自律協調ロボットの安全な社会実装を支援する基盤が整備される。</li>
+                </ul>
+                <b>地銀視点の深掘り</b>
+                <p>
+                    道内では深刻な労働力不足を補うため、食品加工工場やスマート農業（自動操舵トラクター等）、物流倉庫でのロボット導入が急速に拡大しています。顧客が省力化投資を行う際、設備資金の融資提案だけでなく「操業停止や安全リスクを防ぐセキュリティ対策」まで視野に入れた対話が不可欠になります。融資先企業の事業継続計画（BCP）支援や、ITソリューションパートナーの紹介など、金融を超えた伴走支援の切り口として活用できます。
+                </p>
+                <a href="https://news.yahoo.co.jp/articles/58c715d5bdce6d8fadac0a57726205efb596256f?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+            </article>
+
+            <!-- 記事3: 米空軍の航空機整備に人型ロボット導入 -->
+            <article>
+                <h3>米空軍の航空機整備に「人型ロボット」導入へ！ ロボット犬・ドローンと連携し作業時間“最大50％短縮”目指す</h3>
+                <b>ロジカル要約</b>
+                <ul>
+                    <li><strong>背景/経緯:</strong> 高度な技術を要する航空機の保全・点検現場において、熟練技術者の不足と作業効率化が世界的な共通課題となっている。</li>
+                    <li><strong>事象:</strong> 米空軍が機体整備プロセスに「人型ロボット」を試験導入し、四足歩行ロボット（ロボット犬）やドローンと連携させて作業時間の大幅短縮（最大50％）を図る方針を発表。</li>
+                    <li><strong>結果/影響:</strong> 危険作業の遠隔・自律化が進み、省人化と即応態勢の向上が両立されるとともに、民間航空・重工業分野への波及が期待される。</li>
+                </ul>
+                <b>地銀視点の深掘り</b>
+                <p>
+                    新千歳空港を核とする航空物流・MRO（航空整備）や、千歳周辺で進む次世代半導体製造拠点（ラピダス）など、道内では先端製造業と交通インフラの重要性が急上昇しています。高度なメンテナンス業務におけるロボティクス活用の知見は、道内の空港関連企業、バス・鉄道事業者、大型プラント保守企業にとっても関心の高いテーマです。「人手不足を先端技術でどう打破するか」という顧客の切実な経営課題に対して、業界のフロンティア事例として紹介することで高い付加価値を提供できます。
+                </p>
+                <a href="https://news.yahoo.co.jp/articles/1ab7d7ad927b259a83359dcc9dacadcf552f7d80?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+            </article>
+        </section>
+
+        <footer style="text-align: center; margin-top: 3rem; margin-bottom: 2rem;">
+            <p><small>&copy; 2026 北海道地方銀行 新人・内定者研修支援ポータル</small></p>
+        </footer>
     </main>
 </body>
 </html>
