@@ -1,88 +1,124 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>朝のインサイト - 2026年12月09日</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝のインサイト (2026年12月12日) - 道内地銀内定者向けニュースレター</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <style>
+    body {
+      padding: 1.5rem 0;
+    }
+    .weather-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+    .weather-card {
+      background: var(--pico-card-background-color);
+      border: 1px solid var(--pico-muted-border-color);
+      padding: 0.8rem 1.2rem;
+      border-radius: var(--pico-border-radius);
+    }
+    .weather-card small {
+      color: var(--pico-muted-color);
+      display: block;
+    }
+    .weather-card strong {
+      font-size: 1.25rem;
+    }
+    .insight-section {
+      margin-top: 1.25rem;
+      background-color: var(--pico-secondary-background);
+      padding: 1rem;
+      border-left: 4px solid var(--pico-primary);
+      border-radius: 0 var(--pico-border-radius) var(--pico-border-radius) 0;
+    }
+  </style>
 </head>
 <body>
-    <main class="container">
-        <header style="margin-bottom: 2rem;">
-            <h1>☀️ 朝のインサイト (2026年12月09日)</h1>
-            <p><small>北海道の未来を担う内定者のための、毎朝のビジネス＆地域経済ブリーフィング</small></p>
-        </header>
+  <main class="container">
+    <header>
+      <h1>☀️ 朝のインサイト (2026年12月12日)</h1>
+      <p><small>北海道の地域経済・取引先理解を深めるための、内定者向けデイリーブリーフィング</small></p>
+    </header>
 
-        <!-- 天気情報セクション -->
-        <article>
-            <header>
-                <strong>📍 本日の北海道エリアの天候</strong>
-            </header>
-            <div class="grid">
-                <div><strong>天気:</strong> 弱いにわか雪 ❄️</div>
-                <div><strong>最高気温:</strong> -0.88℃</div>
-                <div><strong>最低気温:</strong> -1.14℃</div>
-            </div>
-            <footer style="margin-top: 0.5rem;">
-                <small>路面凍結（ブラックアイスバーン）が懸念される真冬日です。外出時や店舗訪問時の移動には十分ご注意ください。</small>
-            </footer>
-        </article>
+    <!-- 天気情報 -->
+    <article>
+      <header>
+        <strong>❄️ 本日の道内気象状況</strong>
+      </header>
+      <p>最高気温も氷点下の「真冬日」となっています。凍結路面による物流遅延や外回りの交通安全に十分留意が必要です。</p>
+      <div class="weather-grid">
+        <div class="weather-card">
+          <small>天候</small>
+          <strong>曇りがち</strong>
+        </div>
+        <div class="weather-card">
+          <small>最高気温</small>
+          <strong>-2.14℃</strong>
+        </div>
+        <div class="weather-card">
+          <small>最低気温</small>
+          <strong>-2.14℃</strong>
+        </div>
+      </div>
+    </article>
 
-        <section>
-            <h2>📰 今日の厳選経済・ビジネスニュース</h2>
+    <!-- ニュース解説1: ふるさと納税と自治体財政 -->
+    <article>
+      <h3>【一覧表】ふるさと納税で税収はいくら減った？横浜市は373億3000万円で全国最多。流出額ワースト10を確認</h3>
+      <b>ロジカル要約</b>
+      <ul>
+        <li><strong>背景/経緯:</strong> ふるさと納税制度の利用拡大に伴い、大都市圏を中心に住民税等の控除による大規模な税収流出が恒常化している。</li>
+        <li><strong>事象:</strong> 横浜市が全国最多の373億円超の減収となったのを筆頭に、政令指定都市など人口集中地域で巨額の税収流出ワーストランキングが形成されている。</li>
+        <li><strong>結果/影響:</strong> 流出側自治体では公共サービスの維持やインフラ投資の圧縮が懸念される一方、受入側の地方自治体では返礼品開発を通じた地域産業の活性化と自治体間競争が激化している。</li>
+      </ul>
+      <div class="insight-section">
+        <b>地銀視点の深掘り</b>
+        <p>北海道の多くの市町村はふるさと納税の受入超過（恩恵側）にありますが、大都市圏の流出規模の大きさを把握しておくことは、地方財政制度の将来リスクや制度改正の動向を先読みする上で不可欠です。営業現場では、地元特産品（農水産物・加工食品）を扱う取引先企業に対し、ふるさと納税返礼品への採用やEC・発送体制強化に向けた設備投資・運転資金の融資提案、または販路開拓支援の切り口として対話を展開できます。</p>
+      </div>
+      <footer>
+        <a href="https://news.yahoo.co.jp/articles/f2e5ef1a8d3f3e3877de8ef30c56263eef7a238a?source=rss" role="button" class="outline">続きを読む</a>
+      </footer>
+    </article>
 
-            <!-- 記事1: 三井物産 社長交代 -->
-            <article>
-                <h3>三井物産が社長交代、堀健一氏は会長へ　天然ガス畑の山口賢一郎氏が2027年4月に就任</h3>
-                <b>ロジカル要約</b>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 脱炭素化とエネルギー安定供給のバランス（エネルギー・トランジション）が世界的な経営課題となる中、商社大手各社で次世代リーダーへの移行が進む。</li>
-                    <li><strong>事象:</strong> 三井物産は、天然ガス・LNG分野での実績が豊富な山口賢一郎氏が2027年4月に新社長に就任し、現社長の堀健一氏が代表権のある会長に就くトップ人事を発表。</li>
-                    <li><strong>結果/影響:</strong> 地政学リスクに伴うエネルギー調達の重要性が再認識される中、天然ガス・次世代クリーンエネルギー領域への投資・開発戦略が一段と加速する見込み。</li>
-                </ul>
-                <b>地銀視点の深掘り</b>
-                <p>
-                    北海道は石狩湾新港をはじめとするLNG受入・供給拠点や、洋上風力・バイオマスなど脱炭素エネルギーの一大供給ポテンシャルを有しています。大手商社のリーダーシップが「天然ガス・エネルギー転換」に強い布陣へと刷新される動きは、道内におけるエネルギー関連プロジェクトや地域インフラ投資の呼び込み、ひいては地銀のプロジェクトファイナンスや地元サプライヤー支援の機会に直結します。地元企業経営者とも「エネルギー調達コストの見通しと再エネ投資」をテーマに有益な意見交換ができるトピックです。
-                </p>
-                <a href="https://news.yahoo.co.jp/articles/7253a57305885af07bdafc35ff092c63177c393b?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-            </article>
+    <!-- ニュース解説2: 新型軽商用バン・スペーシアベース -->
+    <article>
+      <h3>スズキ「新型スペーシアベース」まもなく発売 「後席レス化」で注目に 販売店に反響を聞いた</h3>
+      <b>ロジカル要約</b>
+      <ul>
+        <li><strong>背景/経緯:</strong> EC市場の拡大に伴うラストワンマイル配送需要の増加や、ソロキャンプ・車中泊といった個人レジャー、移動型オフィスなど多様な用途に対応する軽商用車の需要が高まっている。</li>
+        <li><strong>事象:</strong> スズキが乗用ハイトワゴンの快適性を活かしつつ、後席スペースを割り切って荷室効率を極大化した4ナンバー軽商用車「新型スペーシアベース」を投入し、販売現場で大きな反響を呼んでいる。</li>
+        <li><strong>結果/影響:</strong> 軽自動車税の優遇を受けられる商用車登録でありながら、快適な居住空間を併せ持つため、個人事業主や小規模配送業者、アクティブな個人客の買い替え需要を喚起している。</li>
+      </ul>
+      <div class="insight-section">
+        <b>地銀視点の深掘り</b>
+        <p>道内は公共交通機関に頼れない地域が多く、自営業者や小規模事業者にとって車両は生命線となる生産財です。軽商用車の税制メリットや積載性・維持コストのバランスは、日々のコスト管理に悩む個人商店・配送業・農家の経営者との絶好の話題になります。マイカーローンだけでなく、小規模事業者向けの車両購入資金・リース提携推進、さらには移動販売など新規ビジネス展開を図る顧客への事業計画支援につなげる視点が持てます。</p>
+      </div>
+      <footer>
+        <a href="https://news.yahoo.co.jp/articles/e89e64bb9db9a2527e8d5d11a22d07ea285b39df?source=rss" role="button" class="outline">続きを読む</a>
+      </footer>
+    </article>
 
-            <!-- 記事2: ロボットへのサイバー攻撃防止技術 -->
-            <article>
-                <h3>ネットから現実へ広がる脅威　ロボットへのサイバー攻撃防ぐ技術　富士通が公開</h3>
-                <b>ロジカル要約</b>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 工場、物流拠点、農業、医療などの現場で産業用ロボットや自律搬送車のIoT化が進展する一方、フィジカル空間の機械を遠隔で乗っ取るサイバー脅威が急増。</li>
-                    <li><strong>事象:</strong> 富士通が、外部ネットワークからロボットへの不正アクセスや異常な動作指示を検知・防御する先進セキュリティ技術を新たに公開。</li>
-                    <li><strong>結果/影響:</strong> 物理的な設備破損や作業員の人的被害を防ぎ、スマートファクトリーや自律協調ロボットの安全な社会実装を支援する基盤が整備される。</li>
-                </ul>
-                <b>地銀視点の深掘り</b>
-                <p>
-                    道内では深刻な労働力不足を補うため、食品加工工場やスマート農業（自動操舵トラクター等）、物流倉庫でのロボット導入が急速に拡大しています。顧客が省力化投資を行う際、設備資金の融資提案だけでなく「操業停止や安全リスクを防ぐセキュリティ対策」まで視野に入れた対話が不可欠になります。融資先企業の事業継続計画（BCP）支援や、ITソリューションパートナーの紹介など、金融を超えた伴走支援の切り口として活用できます。
-                </p>
-                <a href="https://news.yahoo.co.jp/articles/58c715d5bdce6d8fadac0a57726205efb596256f?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-            </article>
-
-            <!-- 記事3: 米空軍の航空機整備に人型ロボット導入 -->
-            <article>
-                <h3>米空軍の航空機整備に「人型ロボット」導入へ！ ロボット犬・ドローンと連携し作業時間“最大50％短縮”目指す</h3>
-                <b>ロジカル要約</b>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 高度な技術を要する航空機の保全・点検現場において、熟練技術者の不足と作業効率化が世界的な共通課題となっている。</li>
-                    <li><strong>事象:</strong> 米空軍が機体整備プロセスに「人型ロボット」を試験導入し、四足歩行ロボット（ロボット犬）やドローンと連携させて作業時間の大幅短縮（最大50％）を図る方針を発表。</li>
-                    <li><strong>結果/影響:</strong> 危険作業の遠隔・自律化が進み、省人化と即応態勢の向上が両立されるとともに、民間航空・重工業分野への波及が期待される。</li>
-                </ul>
-                <b>地銀視点の深掘り</b>
-                <p>
-                    新千歳空港を核とする航空物流・MRO（航空整備）や、千歳周辺で進む次世代半導体製造拠点（ラピダス）など、道内では先端製造業と交通インフラの重要性が急上昇しています。高度なメンテナンス業務におけるロボティクス活用の知見は、道内の空港関連企業、バス・鉄道事業者、大型プラント保守企業にとっても関心の高いテーマです。「人手不足を先端技術でどう打破するか」という顧客の切実な経営課題に対して、業界のフロンティア事例として紹介することで高い付加価値を提供できます。
-                </p>
-                <a href="https://news.yahoo.co.jp/articles/1ab7d7ad927b259a83359dcc9dacadcf552f7d80?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-            </article>
-        </section>
-
-        <footer style="text-align: center; margin-top: 3rem; margin-bottom: 2rem;">
-            <p><small>&copy; 2026 北海道地方銀行 新人・内定者研修支援ポータル</small></p>
-        </footer>
-    </main>
+    <!-- ニュース解説3: トラックのスペアタイヤ床下収納の構造と課題 -->
+    <article>
+      <h3>100kgもあるのになぜ取り出しにくい車体下に？ トラックのスペアタイヤの「床下収納」に隠された合理的な理由と弱点</h3>
+      <b>ロジカル要約</b>
+      <ul>
+        <li><strong>背景/経緯:</strong> 貨物輸送の要である大型トラックは、荷台スペースの最大化と低重心化による走行安定性の確保が至上命題となっている。</li>
+        <li><strong>事象:</strong> 100kg前後の重量があるスペアタイヤを床下に吊り下げる構造は荷台容積を犠牲にしない合理性がある一方、泥・雨水・融雪剤等に曝されボルトの錆付きや脱落事故、パンク現場での作業負担という安全上の弱点を抱える。</li>
+        <li><strong>結果/影響:</strong> 整備不良によるスペアタイヤ脱落事故を防ぐため、運送事業者には厳格な日常点検・定期整備が義務付けられており、運行管理や安全対策コストの負担増につながっている。</li>
+      </ul>
+      <div class="insight-section">
+        <b>地銀視点の深掘り</b>
+        <p>北海道は広大な道土を結ぶ長距離トラック輸送への依存度が極めて高く、冬期の凍結防止剤（塩化カルシウム）散布による下回り・足回りの腐食は、本州以上に深刻な車両メンテナンス課題です。道内運送会社への訪問時には、冬期の安全運行管理やタイヤ・車体整備のコスト状況について共感を持ってヒアリングできます。物流業界の「2024年問題」や車両維持管理費の高騰を踏まえた、運転資金枠の設定や車両更新に伴うリース・割賦支援の提案ネタとして活用できます。</p>
+      </div>
+      <footer>
+        <a href="https://news.yahoo.co.jp/articles/b6b2172835cdd4f03137fa28bdcc81ade11ae371?source=rss" role="button" class="outline">続きを読む</a>
+      </footer>
+    </article>
+  </main>
 </body>
 </html>
