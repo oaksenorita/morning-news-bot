@@ -1,84 +1,145 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>朝のインサイト | 2026年12月20日</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>朝のインサイト - 2026年12月21日</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <style>
+    :root {
+      --pico-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    header {
+      margin-bottom: 2rem;
+    }
+    .weather-card {
+      background-color: var(--pico-card-background-color);
+      border-left: 6px solid var(--pico-primary);
+    }
+    .weather-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+    .weather-item {
+      padding: 0.5rem;
+      border-radius: var(--pico-border-radius);
+      background-color: var(--pico-background-color);
+    }
+    .news-section {
+      margin-top: 2rem;
+    }
+    .news-section article {
+      margin-bottom: 2rem;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 12px;
+      margin-bottom: 0.5rem;
+      background-color: var(--pico-primary-background);
+      color: var(--pico-primary);
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
   <main class="container">
-    <header style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
-      <h1>☀️ 朝のインサイト (2026年12月20日)</h1>
-      <p><small>北海道の地域経済と未来を担う新人バンカーのための朝刊ブリーフィング</small></p>
+    <header>
+      <h1>☀️ 朝のインサイト (2026年12月21日)</h1>
+      <p><small>北海道の地方銀行内定者向けデイリーアップデート</small></p>
     </header>
 
-    <!-- 天気セクション -->
-    <article>
+    <!-- 天気情報 -->
+    <article class="weather-card">
       <header>
-        <strong>📍 本日の道内気象概況</strong>
+        <strong>📍 本日の北海道エリア 天候概況</strong>
       </header>
-      <div class="grid">
-        <div><strong>天気:</strong> 小雪 ❄️</div>
-        <div><strong>最高気温:</strong> -5.88℃</div>
-        <div><strong>最低気温:</strong> -7.14℃</div>
+      <div class="weather-grid">
+        <div class="weather-item">
+          <small>天気</small>
+          <div><strong>曇りがち</strong> ☁️</div>
+        </div>
+        <div class="weather-item">
+          <small>最高気温</small>
+          <div><strong>-5.33℃</strong></div>
+        </div>
+        <div class="weather-item">
+          <small>最低気温</small>
+          <div><strong>-8.14℃</strong></div>
+        </div>
       </div>
-      <p style="margin-top: 1rem; margin-bottom: 0;">
-        <small>終日厳しい真冬日となる見通しです。融雪・暖房用の燃料需要が高まる時期である一方、路面凍結（ブラックアイスバーン）による物流・営業活動の停滞に注意が必要です。外回りや店舗訪問の際は万全の防寒と安全運転を心掛けましょう。</small>
-      </p>
+      <footer style="margin-top: 1rem;">
+        <small>※厳しい冷え込みが続いています。融雪設備や暖房需要など、寒冷地特有のエネルギー動向や道路凍結による物流への影響にも気を配りましょう。</small>
+      </footer>
     </article>
 
-    <!-- ニュース1: 軽EV対決 -->
-    <article>
-      <h3>軽EV対決！スズキ・e SKYとBYD・RACCO、価格や性能、使い勝手を比較</h3>
-      <b>ロジカル要約</b>
-      <ul>
-        <li><strong>背景/経緯:</strong> 脱炭素化の流れと軽自動車規格の普及を背景に、日本勢（スズキ）と中国EV大手（BYD）による軽EVセグメントのシェア争いが本格化。</li>
-        <li><strong>事象:</strong> 実用性・航続距離・コストパフォーマンスを武器にした両モデルのスペックや使い勝手の詳細な比較が注目を集めている。</li>
-        <li><strong>結果/影響:</strong> 地方の日常交通を支える「生活の足」としてEVの選択肢が広がり、価格競争と充電インフラ整備への要求が一段と加速。</li>
-      </ul>
-      <b>地銀視点の深掘り</b>
-      <p>
-        北海道の過疎地や車社会において、軽自動車は生活必需品です。しかし寒冷地特有の課題として「厳冬期のバッテリー消費（ヒーター使用時の航続距離低下）」があり、道内普及にはディーラー側の対応力や急速充電スタンドの整備状況が鍵を握ります。自動車販売店（ディーラー）や整備工場を営む取引先とは、「EV取扱比率の推移」や「充電設備投資に伴う設備資金ニーズ」、さらにはガソリンスタンド事業者の業態転換（併設カフェや急速充電スポット化）についての対話の糸口に活用できます。
-      </p>
-      <a href="https://news.yahoo.co.jp/articles/a58a11ebff359dc8710d1d93bd9e8b61611c4ad8?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-    </article>
+    <!-- ニュース解説 -->
+    <section class="news-section">
+      <h2>📰 本日の厳選トピックス</h2>
 
-    <!-- ニュース2: ロイヤルホストの新作メニュー -->
-    <article>
-      <h3>こんなの絶対うまいじゃん…！ロイヤルホストの“新作サイドメニュー”禁断すぎる中毒性でした《実食レビュー》</h3>
-      <b>ロジカル要約</b>
-      <ul>
-        <li><strong>背景/経緯:</strong> 原材料高・人件費高騰が続く外食産業において、客数増だけでなく「客単価向上」や「リピート喚起」を狙う商品開発が急務。</li>
-        <li><strong>事象:</strong> ファミリーレストラン大手ロイヤルホストが、付加価値を高めたこだわりの新作サイドメニューを投入し、高評価を獲得。</li>
-        <li><strong>結果/影響:</strong> メイン料理にプラスワンでの追加注文を自然に促すことで、顧客満足度を損なわずに1人当たり客単価の引き上げに成功。</li>
-      </ul>
-      <b>地銀視点の深掘り</b>
-      <p>
-        道内の飲食業・食品加工業の取引先も、コスト高に直面し「単純な値上げでは客離れが起きる」という悩みを抱えています。ロイヤルホストの事例は、高品質なサイドメニューによるクロスセル（合わせ買い）戦略で客単価を伸ばす好例です。融資先である地元レストランや居酒屋の経営者に対し、「看板メニューの値上げだけでなく、北海道産食材を使った高付加価値な小皿メニューの開発で客単価を補うアプローチ」など、粗利改善に向けたディスカッション材料として提供できます。
-      </p>
-      <a href="https://news.yahoo.co.jp/articles/0b0cb5e3d4cfac32fdcb36e97466aecfe0a19f73?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-    </article>
+      <!-- ニュース 1 -->
+      <article>
+        <span class="tag">基幹産業・アグリビジネス</span>
+        <h3>農業にイノベーションを　県、来年２月サミット開催</h3>
+        
+        <b>ロジカル要約</b>
+        <ul>
+          <li><strong>背景/経緯：</strong>農業分野における就農者の高齢化と深刻な人手不足に対応するため、行政主導での生産性向上施策が急務となっている。</li>
+          <li><strong>事象：</strong>先端技術と農業を掛け合わせた「アグリテック」をテーマに、産官学が連携するイノベーションサミットの開催が決定。</li>
+          <li><strong>結果/影響：</strong>省力化スマート農機やデータドリブン農業の実装に向け、スタートアップと地元生産者・関連メーカーとのオープンイノベーションが加速する。</li>
+        </ul>
 
-    <!-- ニュース3: 昭和のドライブイン -->
-    <article>
-      <h3>「これで1人前？」昭和のドライブインに謎の「富士鍋」の看板 注文すると驚きの光景が…約60年愛される名物料理の正体とは</h3>
-      <b>ロジカル要約</b>
-      <ul>
-        <li><strong>背景/経緯:</strong> 高速道路網の整備や道の駅の台頭により、昭和期に栄えた国道沿いの個人経営ドライブインは全国的に減少傾向にある。</li>
-        <li><strong>事象:</strong> 約60年続くドライブインの独自メニュー「富士鍋」が、その圧倒的ボリュームと名物看板によりSNSや口コミで再注目され、遠方からも集客。</li>
-        <li><strong>結果/影響:</strong> 独自性のある名物グルメとストーリー性が差別化要因となり、競合激化や時代の変化を乗り越えて長寿経営を継続。</li>
-      </ul>
-      <b>地銀視点の深掘り</b>
-      <p>
-        北海道内の国道沿いにも歴史ある飲食店やドライブインが多く存在しますが、多くの経営者が「後継者不足」と「店舗設備の老朽化」に直面しています。名物メニューによるブランド価値やファンコミュニティがある店舗は、単なる廃業ではなく「第三者承継（M&A）」や「道の駅・特産品コーナーへの商品展開」といった再生・承継のポテンシャルを秘めています。地方の個店支援や事業承継コンサルティングを行う際、「地域遺産として愛される味・店舗をどう次世代へ残すか」という視点を意識する絶好の事例です。
-      </p>
-      <a href="https://news.yahoo.co.jp/articles/ea95d71126c4678e008b184a4dae6214b0ef3678?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-    </article>
+        <b>地銀視点の深掘り</b>
+        <p>
+          北海道経済の根幹を支える農業分野において、スマート農業機器導入や環境制御システムへの設備投資資金需要は年々高まっています。新人工員としては、単に運転資金を融資するだけでなく、こうした自治体の実証サミットや国の補助金情報をいち早くキャッチし、農業法人や関連機械ディーラーに情報提供型営業を行うための絶好の会話ネタになります。
+        </p>
 
-    <footer style="text-align: center; margin: 3rem 0 2rem;">
-      <small>© 2026 Regional Bank Newcomer Briefing. Hokkaido Branch.</small>
-    </footer>
+        <a href="https://news.yahoo.co.jp/articles/6fe051d151291cac9fdb8267e0c4996763ca3e07?source=rss" target="_blank" rel="noopener noreferrer" role="button" class="outline">続きを読む</a>
+      </article>
+
+      <!-- ニュース 2 -->
+      <article>
+        <span class="tag">地域振興・人材育成</span>
+        <h3>各務原会議所青年部の４社　仕事の意義伝える　地元中学校で授業</h3>
+
+        <b>ロジカル要約</b>
+        <ul>
+          <li><strong>背景/経緯：</strong>地方における若年層の域外流出が続く中、早期からのキャリア教育や地元企業の認知度向上への取り組みが求められている。</li>
+          <li><strong>事象：</strong>商工会議所青年部（YEG）の地元企業4社が中学校を訪問し、仕事の社会的意義や地域での役割を直接伝える出前授業を実施。</li>
+          <li><strong>結果/影響：</strong>次世代を担う生徒の地元定着意識の醸成に加え、参加企業のブランディングや地域貢献（CSR）活動としての価値向上につながった。</li>
+        </ul>
+
+        <b>地銀視点の深掘り</b>
+        <p>
+          道内中小企業が抱える最大の経営課題の一つが「若手人材の確保・定着」です。地銀の営業現場では、商工会議所青年部（YEG）活動に積極的な若手経営者との接点が非常に多く、彼らのネットワーク構築や採用ブランディング支援はリレーション強化の重要テーマです。「地域での認知向上のために学校連携やインターンシップ等を実施されているか」など、経営者の想いを引き出す対話の糸口になります。
+        </p>
+
+        <a href="https://news.yahoo.co.jp/articles/733fe15ab2fcaa14483b59e0e0b1ad9bf2dd6539?source=rss" target="_blank" rel="noopener noreferrer" role="button" class="outline">続きを読む</a>
+      </article>
+
+      <!-- ニュース 3 -->
+      <article>
+        <span class="tag">飲食DX・ビジネスモデル</span>
+        <h3>Uber Eatsで別々のお店から夕食を注文したら、届いた料理は同じ飲食店で作られていました。配達料は2回分支払う必要があるのでしょうか？</h3>
+
+        <b>ロジカル要約</b>
+        <ul>
+          <li><strong>背景/経緯：</strong>デリバリー市場の定着とともに、1つの厨房で複数業態のメニューを調理・展開する「ゴーストレストラン（シェアキッチン）」モデルが普及。</li>
+          <li><strong>事象：</strong>別々の専門店名で注文した料理が同一店舗で製造されていたことに対し、プラットフォームの配達手数料の発生ルール（注文単位ごとの個別精算）について疑問が提起された。</li>
+          <li><strong>結果/影響：</strong>消費者の手数料理解が進むとともに、飲食店側にとっては初期投資を抑えつつ複数ブランドで客層を拡大できる有効な収益改善策として再認識されている。</li>
+        </ul>
+
+        <b>地銀視点の深掘り</b>
+        <p>
+          道内の飲食店・ホテル業などでも、店舗のアイドルタイム活用や厨房設備の稼働率向上を目的とした「マルチブランド展開（ゴーストキッチン型事業）」は注目されています。原材料費や光熱費が高騰する中、既存設備を流用して売上を多角化する事業再構築の手法として、資金繰り相談や事業再生・転換の支援局面で取引先へ提案できる実践的なトピックです。
+        </p>
+
+        <a href="https://news.yahoo.co.jp/articles/558c49a10461a02afaf4594470104378c2e8e782?source=rss" target="_blank" rel="noopener noreferrer" role="button" class="outline">続きを読む</a>
+      </article>
+    </section>
   </main>
 </body>
 </html>
