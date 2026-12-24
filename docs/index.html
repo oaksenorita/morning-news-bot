@@ -1,81 +1,121 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>朝のインサイト - 2026年12月23日</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>朝のインサイト - 2026年12月24日</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <style>
+    header {
+      margin-bottom: 2rem;
+      border-bottom: 2px solid var(--pico-primary);
+      padding-bottom: 1rem;
+    }
+    .weather-card {
+      background-color: var(--pico-card-background-color);
+      border-left: 5px solid var(--pico-primary);
+    }
+    .weather-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+    .news-card {
+      margin-bottom: 2rem;
+    }
+    .insight-box {
+      background-color: rgba(0, 120, 215, 0.05);
+      border-radius: 6px;
+      padding: 1rem;
+      margin-top: 1rem;
+    }
+  </style>
 </head>
 <body>
-    <main class="container">
-        <header style="margin-bottom: 2rem;">
-            <h1>☀️ 朝のインサイト (2026年12月23日)</h1>
-            <p><small>北海道の地域経済と企業の現場をつなぐ、内定者・若手行員向け毎朝のニュースブリーフィング</small></p>
-        </header>
+  <main class="container">
+    <header>
+      <h1>☀️ 朝のインサイト (2026年12月24日)</h1>
+      <p><small>北海道の未来を担う地方銀行の内定者・新入行員向けデイリートピックス</small></p>
+    </header>
 
-        <article>
-            <header><strong>📍 本日の道内気象概況</strong></header>
-            <div class="grid">
-                <div>
-                    <strong>天気:</strong> 薄い雲
-                </div>
-                <div>
-                    <strong>最高気温:</strong> 2.86℃
-                </div>
-                <div>
-                    <strong>最低気温:</strong> 2.86℃
-                </div>
-            </div>
-            <footer style="margin-top: 1rem; font-size: 0.85rem; color: var(--pico-muted-color);">
-                ※日中も気温が氷点下前後と冷え込み、路面の凍結や融雪によるブラックアイスバーンに注意が必要です。外回りや支店訪問時の運転には十分留意しましょう。
-            </footer>
-        </article>
+    <!-- 本日の天気 -->
+    <article class="weather-card">
+      <header>
+        <strong>📍 本日の道内気象状況</strong>
+      </header>
+      <div class="weather-grid">
+        <div><strong>天気:</strong> 曇りがち ☁️</div>
+        <div><strong>最高気温:</strong> 3.01℃</div>
+        <div><strong>最低気温:</strong> 2.86℃</div>
+      </div>
+      <p style="margin-top: 0.8rem; margin-bottom: 0;">
+        <small>※ 路面凍結（ブラックアイスバーン）や急な降雪に注意が必要です。顧客訪問時の移動時間には余裕を持ったスケジュールを意識しましょう。</small>
+      </p>
+    </article>
 
-        <section>
-            <h2>注目トピックス解説</h2>
+    <!-- ニュース1：相続税申告 -->
+    <article class="news-card">
+      <h3>配偶者の税額軽減、母の相続税が0円になる見込みでも申告書の提出が必要。期限は亡くなったことを知った日の翌日から10か月以内</h3>
+      
+      <p><b>ロジカル要約</b></p>
+      <ul>
+        <li><strong>背景/経緯:</strong> 「配偶者の税額軽減（1億6,000万円または法定相続分まで無税）」制度により、配偶者が取得する遺産に相続税がかからないケースは多いが、制度適用のルールに対する誤解が散見される。</li>
+        <li><strong>事象:</strong> 納税額が実質0円になる見込みであっても、特例を適用するためには「相続開始を知った日の翌日から10か月以内」に税務署への確定申告書の提出が法的に必須となる。</li>
+        <li><strong>結果/影響:</strong> 申告漏れが生じると特例が認められず、予期せぬ本税や無申告加算税が課されるリスクがあり、相続発生後の期限管理と専門家への早期相談が不可欠である。</li>
+      </ul>
 
-            <!-- ニュース1: 高速道路深夜割引見直し -->
-            <article>
-                <h3>高速道路「深夜割引」が2027年2月に激変！得する人・損する人の決定的な違い</h3>
-                <p><b>ロジカル要約</b></p>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 深夜割引適用待ちによる料金所手前のトラック滞留問題や、物流の2024年問題を受けたドライバーの労働環境是正を目的に制度見直しが進行。</li>
-                    <li><strong>事象:</strong> 2027年2月より割引適用条件が見直され、深夜時間帯（0〜4時）の走行分のみを対象とする新計算方式へ抜本改定。</li>
-                    <li><strong>結果/影響:</strong> 走行パターンによって恩恵を受ける事業者と実質値上げとなる事業者の二極化が生じ、物流各社は運行スケジュールの再設計を迫られる。</li>
-                </ul>
-                <p><b>地銀視点の深掘り</b></p>
-                <p>広大な面積を抱え本州向け輸送も多い北海道では、運送業・食品卸売業のコスト構造に直結する極めて重要な制度改変です。担当先である物流事業者に対し、「2027年新制度を見据えた運行管理システムの更新需要」や「配送ルート見直しのコンサルティング」を切り出すきっかけになります。経営者との雑談でも『深夜割引の改定シミュレーションは進んでいますか？』という問いかけから、資金繰り支援や車両・DX投資への融資相談へ繋げることができます。</p>
-                <a href="https://news.yahoo.co.jp/articles/c5ac4190e8de5ec9ed9e59e0e9015099acba7bca?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-            </article>
+      <div class="insight-box">
+        <p><b>地銀視点の深掘り</b></p>
+        <p>地方銀行のリテール営業において、高齢の預金者や資産家顧客との相続・資産承継相談は中核業務の一つです。「税金がゼロなら手続きは不要」と思い込んでいる顧客は少なくありません。10か月というタイムリミットを共有し、提携する税理士や信託機能（遺言信託・遺産整理業務）と連携して迅速に伴走することで、他行への預金流出を防ぎ、次世代（相続人）との新たなリレーション構築につなげる絶好の対話テーマになります。</p>
+      </div>
 
-            <!-- ニュース2: イオン熊本爆発調査委 -->
-            <article>
-                <h3>イオン熊本爆発、遮断弁作動せずと調査委</h3>
-                <p><b>ロジカル要約</b></p>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 商業施設「イオンモール熊本」で発生したガス爆発事故について、専門家による原因調査委員会が検証を実施。</li>
-                    <li><strong>事象:</strong> 地震などの有事や異常を検知してガス供給を止めるはずの緊急遮断弁センサーが、適切に作動していなかったことが判明。</li>
-                    <li><strong>結果/影響:</strong> 大規模集客施設や製造工場における防災・保安設備の点検基準見直し、および設備機器メーカーの信頼性再検証が求められる事態に。</li>
-                </ul>
-                <p><b>地銀視点の深掘り</b></p>
-                <p>商業施設運営会社や食品加工場、ホテルなどの取引先に対する「事業継続計画（BCP）および安全対策設備の総点検」を促すタイムリーな話題です。老朽化した配管や保安センサーの更新は設備資金ニーズの宝庫です。『有事の遮断弁や防災設備は直近いつ更新・点検されましたか？』というヒアリングから、防災・BCP対策融資や損害保険の見直し提案へと展開する銀行員としての実務的視点を身につけておきましょう。</p>
-                <a href="https://news.yahoo.co.jp/articles/a244f20e924f9a09282cb3ba9c6616227437db58?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-            </article>
+      <footer>
+        <a href="https://news.yahoo.co.jp/articles/57c2ab5352c7cb02d1f239e2a66b6abd83e15955?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+      </footer>
+    </article>
 
-            <!-- ニュース3: ダンロップ TAS2027出展 -->
-            <article>
-                <h3>ダンロップがTAS2027に出展 最新のタイヤ技術やレーシングマシンを披露</h3>
-                <p><b>ロジカル要約</b></p>
-                <ul>
-                    <li><strong>背景/経緯:</strong> 自動車業界のEV化や環境配慮が加速する中、東京オートサロン2027（TAS2027）が開催予定。</li>
-                    <li><strong>事象:</strong> ダンロップ（住友ゴム）が次世代モビリティに対応する新素材採用タイヤや最先端レーシング技術を展示発表。</li>
-                    <li><strong>結果/影響:</strong> EV特有の重量増・高トルクに対応するタイヤ性能や、サステナブル素材の商用化トレンドが市場に示される。</li>
-                </ul>
-                <p><b>地銀視点の深掘り</b></p>
-                <p>車社会かつ厳冬期のスタッドレスタイヤ装着が必須である北海道において、タイヤおよび自動車関連産業は地域経済の要です。道内のカーディーラー、整備工場、タイヤ特約店との商談において、EVシフトに伴うタイヤ摩耗サイクルや高単価商材の動向は経営上の関心事です。『EV普及に伴い、タイヤ販売や点検整備の収益構造はどう変わりそうですか？』といった未来志向の会話ネタとして活用できます。</p>
-                <a href="https://news.yahoo.co.jp/articles/4ba15b38bf1bf3538204b7a79f1ee5cf5cdd972b?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-            </article>
-        </section>
-    </main>
+    <!-- ニュース2：公共交通キャッシュレス -->
+    <article class="news-card">
+      <h3>乗車はカードかざすだけ！ 妙高高原観光バスで現金不要の「クレカ乗車」開始!!</h3>
+      
+      <p><b>ロジカル要約</b></p>
+      <ul>
+        <li><strong>背景/経緯:</strong> スノーリゾート等におけるインバウンド観光客の増加に伴い、交通機関における両替の手間や多言語対応、スムーズな決済環境の整備が急務となっていた。</li>
+        <li><strong>事象:</strong> 妙高高原観光バスがVisa等のタッチ決済に対応したクレジットカード乗車システムを導入。専用ICカード不要で、手持ちのカードを端末にかざすだけで乗車可能となった。</li>
+        <li><strong>結果/影響:</strong> 外国人観光客の利便性が飛躍的に向上し、車内混雑の緩和や運行の定時性確保、さらには乗降データの分析による路線最適化が期待されている。</li>
+      </ul>
+
+      <div class="insight-box">
+        <p><b>地銀視点の深掘り</b></p>
+        <p>ニセコや富良野を抱える北海道にとっても極めて身近かつ重要なテーマです。当行が注力するキャッシュレス決済端末（加盟店業務）の導入提案先として、道内のバス・タクシー・遊覧船といった二次交通事業者が有力な候補となります。「観光DXによる人手不足対策とインバウンド消費獲得」の好事例として、地元の交通事業者や観光協会との面談で話題提供を行い、決済ソリューションおよび設備資金の融資提案へと話を展開できます。</p>
+      </div>
+
+      <footer>
+        <a href="https://news.yahoo.co.jp/articles/ce4b8e9f46126086c38888ac38381427568bcfed?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+      </footer>
+    </article>
+
+    <!-- ニュース3：新型EVオフローダー -->
+    <article class="news-card">
+      <h3>新型スバル アンチャーテッド・ウィルダネス登場へ!!! スバル初の電動オフローダー誕生か</h3>
+      
+      <p><b>ロジカル要約</b></p>
+      <ul>
+        <li><strong>背景/経緯:</strong> 世界的な脱炭素化の潮流とEVシフトが進む中、悪路走破性やタフネス性能を強みとするスバルにおいて、本格オフロード領域での電動化モデル投入が待望されていた。</li>
+        <li><strong>事象:</strong> スバル初の本格電動オフローダーと目される「アンチャーテッド・ウィルダネス」の登場計画が浮上。四駆性能と電動駆動ならではのトルク制御を融合した新世代モデルと目される。</li>
+        <li><strong>結果/影響:</strong> 寒冷地や豪雪地帯において課題視されてきた「EVの走破性・信頼性」を打破する試みとして、アウトドア層や降雪地域ユーザーから熱い注目を集めている。</li>
+      </ul>
+
+      <div class="insight-box">
+        <p><b>地銀視点の深掘り</b></p>
+        <p>北海道はスバル車のAWD（四輪駆動）への信頼が非常に厚い地域ですが、同時に冬場のEVバッテリー消費や走行性能への不安から電動車シフトが全国平均より緩やかな傾向があります。このニュースは、道内ディーラーや自動車整備工場などの取引先との業界動向交換において「北海道でのEV普及スピードと顧客の受容性」を語る格好のアイスブレイクになります。また、急速充電スタンドの整備など脱炭素・観光インフラ投資に関するファイナンスニーズを探るきっかけにもなります。</p>
+      </div>
+
+      <footer>
+        <a href="https://news.yahoo.co.jp/articles/497840f236a53ede5b6bd4dba876f24216ffdd4d?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+      </footer>
+    </article>
+  </main>
 </body>
 </html>
