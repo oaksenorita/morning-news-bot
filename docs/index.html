@@ -3,83 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>朝のインサイト (2026年12月26日) - 北海道地銀内定者向け情報</title>
+    <title>朝のインサイト (2026年12月28日) - 北海道の地銀内定者向け</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <style>
+        header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--pico-muted-border-color);
+            padding-bottom: 1rem;
+        }
+        .weather-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        .weather-card {
+            background-color: var(--pico-card-background-color);
+            padding: 1rem;
+            border-radius: var(--pico-border-radius);
+            text-align: center;
+        }
+        .weather-card .val {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+        .badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+            background-color: var(--pico-primary-background);
+            color: var(--pico-primary-inverse);
+            margin-bottom: 0.5rem;
+        }
+    </style>
 </head>
 <body>
     <main class="container">
-        <header style="margin-bottom: 2rem;">
-            <h1>☀️ 朝のインサイト (2026年12月26日)</h1>
-            <p><small>北海道の地域経済と未来を担う内定者のためのデイリー・ブリーフィング</small></p>
+        <header>
+            <h1>☀️ 朝のインサイト (2026年12月28日)</h1>
+            <p><small>道内配属に向けて経済感度を高める、新人・内定者向けデイリーブリーフィング</small></p>
         </header>
 
         <!-- 天気情報 -->
         <article>
-            <header><strong>📍 道内の気象概況</strong></header>
-            <div class="grid">
-                <div>
-                    <strong>天気:</strong> にわか雪
+            <header>
+                <strong>📍 本日の道内気象概況</strong>
+            </header>
+            <p>年末の寒波が続いています。路面凍結や吹雪による交通障害への警戒が必要です。営業活動や通勤時の安全確保を第一に行動しましょう。</p>
+            <div class="weather-grid">
+                <div class="weather-card">
+                    <small>天候</small>
+                    <div class="val">曇りがち ☁️</div>
                 </div>
-                <div>
-                    <strong>最高気温:</strong> -5.14℃
+                <div class="weather-card">
+                    <small>最高気温</small>
+                    <div class="val" style="color: #0077cc;">-1.99℃</div>
                 </div>
-                <div>
-                    <strong>最低気温:</strong> -5.88℃
+                <div class="weather-card">
+                    <small>最低気温</small>
+                    <div class="val" style="color: #004499;">-6.14℃</div>
                 </div>
             </div>
-            <footer style="margin-top: 1rem;">
-                <small>真冬日が続いています。凍結路面による物流遅延や通勤時の安全確認、取引先への季節のご挨拶の際には暖房コスト・除雪コストの話題への配慮が有効です。</small>
-            </footer>
         </article>
 
         <section>
-            <h2>厳選ビジネストピックス（地銀視点解説）</h2>
+            <h2>📰 本日の厳選ニュース解説（地銀・金融ビジネス視点）</h2>
 
             <!-- ニュース1 -->
             <article>
-                <h3>会社が倒産、8カ月払われていない給料は古い月が国の立て替えの対象外。30歳以上で月給30万円なら、240万円のうち戻るのはいくら？</h3>
+                <span class="badge">事業承継・ファンド投資</span>
+                <h3>「よっちゃんイカ」メーカーを商工中金グループなど買収　事業承継支援、創業家社長は留任</h3>
                 <b>ロジカル要約</b>
                 <ul>
-                    <li><strong>背景/経緯:</strong> 企業の経営破綻時に従業員を救済する「未払賃金立替払制度」が存在するが、立替対象となる未払期間や上限額には厳格な法的制限が設けられている。</li>
-                    <li><strong>事象:</strong> 8カ月間の未払賃金（月給30万円×8＝240万円）がある場合、請求可能な直近6カ月分のみが対象となり、その上限（30歳以上45歳未満は176万円）の8割（約140.8万円）しか立替対象にならず、全額回収は極めて困難。</li>
-                    <li><strong>結果/影響:</strong> 経営悪化の初期段階で賃金遅配が発生している場合、早期に抜本的支援や再建を行わなければ、従業員の生活破綻や人材流出を招き、企業の再建価値を急速に損なう。</li>
+                    <li><strong>背景/経緯：</strong>知名度の高い伝統的駄菓子メーカー「よっちゃん食品工業」において、後継者問題の解決と更なる成長基盤の構築が課題となっていた。</li>
+                    <li><strong>事象：</strong>官民連携の商工中金グループ傘下ファンドなどが同社を買収。一方で創業家社長は留任し、経営の連続性を維持するスキームを採用。</li>
+                    <li><strong>結果/影響：</strong>株式の過半をファンドが保有することで資本と経営の分離を進めつつ、既存ブランド力を活かしたガバナンス強化と次世代への円滑な事業承継モデルを提示した。</li>
                 </ul>
                 <b>地銀視点の深掘り</b>
-                <p>融資先管理（モニタリング）において、「給与遅配」は最も深刻な経営危機シグナルです。道内の中小企業でも人手不足を背景とした事業承継難やコスト高倒産が増加傾向にあります。融資担当者としては、決算書上の数値だけでなく、預金口座の給与振込データや社会保険料の納付状況を注視し、早期の事業再生支援やリスケジュール提案に繋げる視点が求められます。経営者との面談時には、資金繰りの表面的な数字だけでなく、従業員エンゲージメントの維持状況にまで踏み込んだヒアリングが重要です。</p>
-                <a href="https://news.yahoo.co.jp/articles/bfea0e526b89671265dd3d59a37fe93df6c06676?source=rss" role="button" class="outline">続きを読む</a>
+                <p>道内の中小・中堅企業でも高齢化に伴う「後継者不在問題」は最重要経営課題です。本件のように、創業家が社長に留任して現場力を担保しつつ、金融系ファンドが資本を受け止めるアプローチは、経営者の引退不安を和らげる有力な提案シナリオになります。取引先社長との雑談で「親族内承継だけでなく、ファンドを活用して経営に残りながら資本を安定化させるスキームも増えています」と情報提供できると、事業承継やM&amp;A相談への契機をつかむことができます。</p>
+                <a href="https://news.yahoo.co.jp/articles/e2739b5f7c1b5eec402e23ef1603351b24435301?source=rss" role="button" class="outline">続きを読む</a>
             </article>
 
             <!-- ニュース2 -->
             <article>
-                <h3>「本気出せる」のは「30分だけ」！ JR貨物の電気機関車EF210形の「逆転の発想」とは</h3>
+                <span class="badge">エネルギー・コスト管理・与信</span>
+                <h3>「新電力企業」　大手が全体業績を牽引し堅調　改正電気事業法で経営健全化が加速か</h3>
                 <b>ロジカル要約</b>
                 <ul>
-                    <li><strong>背景/経緯:</strong> 従来の貨物機関車は全線最高負荷に合わせた過剰スペック設計が多く、導入・維持コストの高さが鉄道貨物事業の採算面での課題となっていた。</li>
-                    <li><strong>事象:</strong> EF210形（桃太郎）は、走行路線全体の勾配特性を分析し、最大の難所である峠越え区間（約30分間）のみ定格以上の高出力を許容する設計思想を採用した。</li>
-                    <li><strong>結果/影響:</strong> 過度な高出力を常時維持する構造を省くことで、製造コストの削減、軽量化による線路負荷軽減、メンテナンス効率の向上を両立させ、現在も主力機として高稼働を続けている。</li>
+                    <li><strong>背景/経緯：</strong>燃料高騰や卸電力市場の急変動で新電力の経営破綻・撤退が相次いだ時期を経て、事業者の財務・供給安定性が厳しく問われていた。</li>
+                    <li><strong>事象：</strong>大手資本系を中心とする新電力が業績を大きく牽引し、業界全体で業績が底打ち・堅調傾向へ移行。さらに改正電気事業法による制度的見直しも経営健全化の後押しとなっている。</li>
+                    <li><strong>結果/影響：</strong>価格競争から「資本力とリスク管理力」重視の選別が進み、安定した供給力を持つ企業へ顧客や資金の集約が進んでいる。</li>
                 </ul>
                 <b>地銀視点の深掘り</b>
-                <p>北海道の基幹産業である農業や食品製造業にとって、本州向け貨物輸送を支える鉄道インフラの効率化は、輸送コスト直結の重大事です。また、本事例の「ピーク時に合わせたフルスペック投資を避け、運用上の許容範囲を見極めて設備投資を最適化する」という設計思想は、道内中小企業のDX投資や脱炭素設備投資のコンサルティングにも通底します。過剰投資に陥りがちな取引先経営者に対し、真に必要な稼働率と費用対効果を見極めた現実的な設備資金調達提案を行う好例として対話に活用できます。</p>
-                <a href="https://news.yahoo.co.jp/articles/2bf60b6183a124fb0c36a5e087daa271c0c83437?source=rss" role="button" class="outline">続きを読む</a>
+                <p>北海道は冬場の暖房・動力需要が極めて大きく、製造業・食品加工業・観光宿泊業など多岐にわたる取引先の営業利益が電力コストに直結します。顧客企業がどの電力会社とどんな契約形態を結んでいるかは、与信判断（返済原資の安定性）に直結する重要項目です。「エネルギー契約の見直し状況」や「電気代高騰の価格転嫁の進捗度」をヒアリングする際のフックとして活用できます。</p>
+                <a href="https://news.yahoo.co.jp/articles/72437671a1c2cb7f082d88c9ebe2f8948bba7066?source=rss" role="button" class="outline">続きを読む</a>
             </article>
 
             <!-- ニュース3 -->
             <article>
-                <h3>配車サービスで174インチの没入体験 XRグラス「VITURE」、滴滴と新たな販路開拓</h3>
+                <span class="badge">企業再生・商業テナントリスク</span>
+                <h3>【続報】服飾雑貨等販売のブルーブルーエジャパン（株）（東京）が会社更生開始決定</h3>
                 <b>ロジカル要約</b>
                 <ul>
-                    <li><strong>背景/経緯:</strong> XRデバイスの一般普及に向け、単なるガジェット販売を超えた具体的な利用シーン（ユースケース）の創出が各社で模索されている。</li>
-                    <li><strong>事象:</strong> XRグラス開発企業「VITURE」が、中国配車サービス大手「滴滴（DiDi）」の車両内エンタメとして協業し、移動時間を没入型シアター体験に変える実証と販路開拓を展開。</li>
-                    <li><strong>結果/影響:</strong> 移動という「隙間時間」を高付加価値な体験空間に転換することで、ハードウェアの認知向上とMaaS（Mobility as a Service）事業者の付加価値・客単価向上を同時に実現した。</li>
+                    <li><strong>背景/経緯：</strong>駅ビルや商業施設を中心に全国展開していた有名生活雑貨チェーンだが、個人消費の伸び悩みや出店コスト増、消費行動の変化等により資金繰りが悪化。</li>
+                    <li><strong>事象：</strong>東京地裁より会社更生手続の開始決定を受け、スポンサー選定や再建計画の策定プロセスへ移行した。</li>
+                    <li><strong>結果/影響：</strong>多店舗展開モデルの固定費負担やモール依存のリスクが浮き彫りになり、商業施設側のテナント空室リスクや関連取引先の焦げ付き懸念が発生。</li>
                 </ul>
                 <b>地銀視点の深掘り</b>
-                <p>北海道は広大な面積ゆえに観光地間や空港からの移動時間が長いという課題を抱えています。しかし本ニュースのように「移動時間そのものをエンタメ空間やリラクゼーション体験としてマネタイズする」アプローチは、インバウンド誘致を進める道内のハイヤー・観光バス運行会社、地方鉄道にとって極めて有望な事業アイデアです。地域交通の維持に悩む事業者への新規ビジネス創出支援や、観光DX補助金・設備資金融資の提案において、「移動時間の空間価値向上」という切り口で意見交換を行う契機となります。</p>
-                <a href="https://news.yahoo.co.jp/articles/2e60543eeca7f63876d340936446ae513458b439?source=rss" role="button" class="outline">続きを読む</a>
+                <p>道内主要都市（札幌駅地下街、JR駅ビル、大型ショッピングセンターなど）にも多数出店していた身近なブランドの倒産です。銀行員として注目すべきは、「同社に不動産を賃貸している地元デベロッパー・商業ビルオーナーへの賃料未払いや空室化リスク」です。内定者の段階から「倒産報道を見たとき、貸出先（家主・納入業者）に連鎖的な悪影響が及ばないか」を立体的に連想するクセをつけておくことが、将来の融資管理・審査業務で極めて重要になります。</p>
+                <a href="https://news.yahoo.co.jp/articles/d350beb7c8079e4239f87f90f9166557c713a3f6?source=rss" role="button" class="outline">続きを読む</a>
             </article>
         </section>
 
-        <footer style="text-align: center; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--pico-muted-border-color);">
-            <small>© 2026 Hokkaido Local Bank New Joiners Academy. 毎日の情報収集を、確かなコンサルティング力へ。</small>
+        <footer>
+            <hr>
+            <p><small>&copy; 2026 北海道地区 地方銀行 内定者育成支援プログラム</small></p>
         </footer>
     </main>
 </body>
