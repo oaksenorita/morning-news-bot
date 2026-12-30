@@ -1,122 +1,144 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>朝のインサイト (2026年12月29日)</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
-  <style>
-    header {
-      margin-top: 2rem;
-      margin-bottom: 2rem;
-    }
-    .weather-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 1rem;
-      align-items: center;
-    }
-    .badge {
-      display: inline-block;
-      padding: 0.25rem 0.6rem;
-      border-radius: 4px;
-      font-size: 0.85rem;
-      background-color: var(--pico-primary-background);
-      color: var(--pico-primary-inverse);
-      margin-bottom: 0.5rem;
-    }
-    article {
-      margin-bottom: 2rem;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>朝のインサイト (2026年12月30日)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <style>
+        header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--pico-muted-border-color);
+            padding-bottom: 1rem;
+        }
+        .weather-card {
+            background-color: var(--pico-card-background-color);
+            border-left: 4px solid var(--pico-primary);
+        }
+        .weather-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        .weather-item {
+            display: flex;
+            flex-direction: column;
+        }
+        .weather-item span.label {
+            font-size: 0.85rem;
+            color: var(--pico-muted-color);
+        }
+        .weather-item span.value {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        article {
+            margin-bottom: 2rem;
+        }
+        ul.logical-summary {
+            margin-bottom: 1rem;
+        }
+        .banker-insight {
+            background-color: rgba(var(--pico-primary-rgb), 0.05);
+            padding: 0.75rem 1rem;
+            border-radius: var(--pico-border-radius);
+            margin-top: 1rem;
+            margin-bottom: 1.25rem;
+            border-left: 3px solid var(--pico-primary);
+        }
+    </style>
 </head>
 <body>
-  <main class="container">
-    <header>
-      <h1>☀️ 朝のインサイト (2026年12月29日)</h1>
-      <p><small>北海道の地方銀行 内定者向けモーニングブリーフィング</small></p>
-    </header>
+    <main class="container">
+        <header>
+            <h1>☀️ 朝のインサイト (2026年12月30日)</h1>
+            <p><small>北海道の未来を担う新人行員のためのデイリー・ブリーフィング</small></p>
+        </header>
 
-    <!-- 天気情報 -->
-    <article>
-      <header>
-        <strong>📍 本日の道内気象状況</strong>
-      </header>
-      <div class="weather-grid">
-        <div>
-          <span>天候:</span> <strong>小雪 ❄️</strong>
-        </div>
-        <div>
-          <span>最高気温:</span> <strong>-3.14 ℃</strong> (真冬日)
-        </div>
-        <div>
-          <span>最低気温:</span> <strong>-3.14 ℃</strong>
-        </div>
-      </div>
-      <footer>
-        <small>※年末の寒波に伴い路面凍結や吹雪が予想されます。外訪活動の安全管理や年末年始のATM・店舗保守への目配りも銀行実務では不可欠です。</small>
-      </footer>
-    </article>
+        <!-- 天気セクション -->
+        <article class="weather-card">
+            <header>
+                <strong>📍 本日の道内気象情報</strong>
+            </header>
+            <div class="weather-grid">
+                <div class="weather-item">
+                    <span class="label">天候</span>
+                    <span class="value">弱いにわか雪 🌨️</span>
+                </div>
+                <div class="weather-item">
+                    <span class="label">最高気温</span>
+                    <span class="value">-5.33 ℃</span>
+                </div>
+                <div class="weather-item">
+                    <span class="label">最低気温</span>
+                    <span class="value">-6.14 ℃</span>
+                </div>
+            </div>
+            <footer>
+                <small>路面凍結や吹雪による交通の乱れに留意し、外出時や顧客訪問の際は十分な時間管理を徹底しましょう。</small>
+            </footer>
+        </article>
 
-    <!-- ニュース1 -->
-    <article>
-      <div class="badge">不動産・融資実務</div>
-      <h3>賃借人が「大家敗訴の裁判例」を並べても無意味？ 建替えを理由とする立ち退き要求、裁判所の判断を分けたポイント【弁護士が解説】</h3>
-      
-      <b>ロジカル要約</b>
-      <ul>
-        <li><strong>背景/経緯:</strong> 昭和・平成初期に建築された賃貸不動産の老朽化が進み、維持修繕コストの増大と安全面から建て替え需要が全国的に高まっている。</li>
-        <li><strong>事象:</strong> 賃貸借契約の解除（立ち退き要求）において、過去の判例を踏まえつつも、建物の老朽度合、大家側の建替えの必要性、立退料の妥当性など「正当事由」の総合判断基準が解説されている。</li>
-        <li><strong>結果/影響:</strong> 形式的な過去の敗訴例にとらわれず、実務に即した計画・条件提示を行うことで、円滑な立ち退きおよび再開発・建て替え交渉の進展が可能となる。</li>
-      </ul>
+        <!-- ニュースセクション 1 -->
+        <article>
+            <h3>佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に</h3>
+            
+            <b>ロジカル要約</b>:
+            <ul class="logical-summary">
+                <li><strong>背景/経緯:</strong> 物流業界における「2024年問題」以降のドライバー不足や人件費・燃料費の上昇、大型荷物のハンドリング負荷増大。</li>
+                <li><strong>事象:</strong> 2027年1月1日より佐川急便が運賃改定を実施。全体平均で13.8％、特に大型区分（170サイズ）では最大25％（4,200円）の大幅引き上げを断行。</li>
+                <li><strong>結果/影響:</strong> 荷主企業へのコスト転嫁が本格化。特に大型商材を扱う製造・卸売・Eコマース事業者の営業利益率を直接圧迫する要因に。</li>
+            </ul>
 
-      <b>地銀視点の深掘り</b>
-      <p>
-        道内でも築古アパートや中小ビルの再開発・建て替え案件は地主・資産家層における最重要課題の一つです。不動産オーナーへの融資提案においては、単に建築資金を用立てるだけでなく、入居者の立ち退き交渉や立退料の資金繰り、立ち退き完了までのつなぎ融資まで見据えた総合的なソリューションが求められます。事業承継を控える顧客との面談で「物件の老朽化対策と将来キャッシュフロー」を話題にする絶好の切り口となります。
-      </p>
+            <b>地銀視点の深掘り</b>:
+            <div class="banker-insight">
+                <p><strong>取引先への影響・顧客との会話ネタ:</strong><br>
+                広大な道内市場および本州への移出に依存する道内企業にとって、物流費の高騰は致命的なコスト増要因です。特に海を越える大型特産品や家具・資材等を扱う取引先には、「年明けの価格転嫁が自社商品の販売価格に反映できているか」をヒアリングする絶好の切り口になります。単なるコスト嘆きで終わらせず、共同配送スキームの提案や、輸送料上昇を吸収するための付加価値向上投資・運転資金需要の掘り起こしにつなげましょう。</p>
+            </div>
 
-      <a href="https://news.yahoo.co.jp/articles/83e1da1c5716a86babf854a498b83dc8a61032d8?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-    </article>
+            <a href="https://news.yahoo.co.jp/articles/cbc3d4eb2c1282d3a57b5d916c25b9d452a39813?source=rss" role="button" class="outline">続きを読む</a>
+        </article>
 
-    <!-- ニュース2 -->
-    <article>
-      <div class="badge">自動車産業・GX</div>
-      <h3>テスラ『モデル3』と『モデルY』、2027年もCEV補助金の対象に…モデル3は実質455万1000円から</h3>
-      
-      <b>ロジカル要約</b>
-      <ul>
-        <li><strong>背景/経緯:</strong> 政府による脱炭素化推進政策の一環として、クリーンエネルギー自動車（CEV）導入促進に向けた購入補助金制度が継続運用されている。</li>
-        <li><strong>事象:</strong> テスラの主力車種「モデル3」および「モデルY」が2027年も継続して補助金対象に認定され、モデル3は実質455万1000円から購入可能となった。</li>
-        <li><strong>結果/影響:</strong> 価格競争力の維持により国内EV市場における外資系メーカーのプレゼンスが維持され、充電インフラ投資や周辺サービスの拡充がさらに加速する。</li>
-      </ul>
+        <!-- ニュースセクション 2 -->
+        <article>
+            <h3>人員削減の理由は本当にAIなのか？…経済学者が疑う企業の「AIウォッシング」と株価上昇のからくり（海外）</h3>
+            
+            <b>ロジカル要約</b>:
+            <ul class="logical-summary">
+                <li><strong>背景/経緯:</strong> 米国市場を中心に生成AIブームに伴う「AIによる業務代替と人員削減」の発表が株式市場で好感されるトレンドが定着。</li>
+                <li><strong>事象:</strong> 一部の経済学者が、企業の人員削減発表の真の動機はAIの導入成果ではなく、業績不振の隠蔽や株価維持を目的とした見せかけの「AIウォッシング」であると警鐘。</li>
+                <li><strong>結果/影響:</strong> AI導入を標榜する企業の財務体質や実質的な生産性向上の実効性に対し、投資家や金融機関による精査の目が厳格化。</li>
+            </ul>
 
-      <b>地銀視点の深掘り</b>
-      <p>
-        広大な北海道において自家用車は生活必需品であり、マイカーローンは個人リテール部門の柱の一つです。EVの普及動向は、新車ローン提案の機会であると同時に、寒冷地特有のバッテリー課題や急速充電スポット整備といった地域インフラ整備（自治体や観光地向け設備投資融資）のビジネスチャンスでもあります。道内自動車ディーラーや整備工場などの法人取引先に対しても、EVシフトに伴う整備機器投資や収益構造の変化について対話を行う好材料です。
-      </p>
+            <b>地銀視点の深掘り</b>:
+            <div class="banker-insight">
+                <p><strong>取引先への影響・顧客との会話ネタ:</strong><br>
+                企業の決算書や経営計画書を分析する際、「DX推進」「AI導入による効率化」といった耳触りの良いキーワードを鵜呑みにせず、本質的な収益力向上やキャッシュフローの創出に結びついているかを客観的に見抜く眼養いが求められます。道内の中小企業経営者との対談では、「AIツールを導入したものの現場の省力化に繋がっていない」という課題を抱える先も多いため、実効性のあるDX伴走支援や補助金活用アドバイスを提供するための論点として活用できます。</p>
+            </div>
 
-      <a href="https://news.yahoo.co.jp/articles/4b92e07488f38f62c6a9c10417fd37c325db05ad?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-    </article>
+            <a href="https://news.yahoo.co.jp/articles/5d3de34ae97ff32dcf76e0ded26ee3a7a787fc03?source=rss" role="button" class="outline">続きを読む</a>
+        </article>
 
-    <!-- ニュース3 -->
-    <article>
-      <div class="badge">リテール・資産形成</div>
-      <h3>【係長級の年収】40〜44歳の平均はいくら？残業代と賞与込みで「30〜34歳」は約647万円</h3>
-      
-      <b>ロジカル要約</b>
-      <ul>
-        <li><strong>背景/経緯:</strong> 賃金引き上げの動きが続く中、中堅層（係長・主任クラス）の世代別年収データに対する関心がビジネスパーソンの間で高まっている。</li>
-        <li><strong>事象:</strong> 統計データによると、係長級の平均年収は30〜34歳で約647万円、40〜44歳では役職や企業規模に応じたさらなる上積みが見られる実態が公表された。</li>
-        <li><strong>結果/影響:</strong> 働き盛り世代におけるライフステージの変化（住宅購入、教育費ピークなど）に伴う可処分所得の使い方・資産形成意識に影響を与えている。</li>
-      </ul>
+        <!-- ニュースセクション 3 -->
+        <article>
+            <h3>「遅れてるのは後ろの電車なのになぜ止まる？」 鉄道があえて発車を遅らせる理由</h3>
+            
+            <b>ロジカル要約</b>:
+            <ul class="logical-summary">
+                <li><strong>背景/経緯:</strong> 鉄道ダイヤの乱れ発生時、旅客からは「自列車が定時なのに後続車の遅延理由で発車待ちをする」運用が非効率に見える疑問が存在。</li>
+                <li><strong>事象:</strong> 鉄道会社は運行間隔の偏りによる特定列車への乗客集中や玉突き衝突事故・混雑激化を防ぐため、敢えて先行列車を抑止してダイヤの平準化（間隔調整）を実施。</li>
+                <li><strong>結果/影響:</strong> 部分最適（先行車だけ急がせる）を排除し、ネットワーク全体の輸送力維持と安全性という全体最適を優先する運行管理が機能。</li>
+            </ul>
 
-      <b>地銀視点の深掘り</b>
-      <p>
-        30〜40代の中堅層は、銀行リテール業務において「住宅ローン借換・新規実行」「NISA口座開設を通じた投信積立」「教育資金準備」「生命保険見直し」など、あらゆる取引の核となるターゲット層です。道内取引先企業の従業員向けマネープランセミナー（職域営業）や、富裕層予備軍への早期アプローチを行う際の基礎データとして頭に入れておくべき重要指標と言えます。「同世代の平均的な年収とライフイベントの資金計画」を顧客に提示できる相談相手としての価値を発揮しましょう。
-      </p>
+            <b>地銀視点の深掘り</b>:
+            <div class="banker-insight">
+                <p><strong>取引先への影響・顧客との会話ネタ:</strong><br>
+                この「部分最適ではなく全体最適を優先する」というロジックは、製造業やサプライチェーンを抱える地元企業の工程管理・在庫適正化の議論に応用可能です。「一工程だけを急がせても後工程の滞留（ボトルネック）を生む」という製造現場の課題や、銀行支店内の業務分担・書類決済フローの平準化を考える上でも優れたアナロジーとなります。経営者との雑談で業務プロセスの可視化を促すきっかけとして共有できるビジネス教養ネタです。</p>
+            </div>
 
-      <a href="https://news.yahoo.co.jp/articles/ad7e4df71809655eaf9d06f85470141658fc505a?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
-    </article>
-  </main>
+            <a href="https://news.yahoo.co.jp/articles/a48aa7b5a68ca9c5d45a55b835fa29e21c6f6735?source=rss" role="button" class="outline">続きを読む</a>
+        </article>
+    </main>
 </body>
 </html>
