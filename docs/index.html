@@ -1,92 +1,90 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>朝のインサイト | 北海道地銀新人向け情報ポータル</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>朝のインサイト - 2027年01月02日</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <style>
+        header { margin-bottom: 2rem; }
+        .weather-info { display: flex; gap: 2rem; flex-wrap: wrap; }
+        .weather-item { margin-bottom: 0; }
+        .news-section { margin-top: 2rem; }
+        ul { margin-bottom: 1rem; }
+    </style>
 </head>
 <body>
-  <main class="container">
-    <header style="margin-bottom: 2rem;">
-      <h1>☀️ 朝のインサイト (2027年01月01日)</h1>
-      <p><small>北海道の未来を担う新人バンカーのためのデイリー・ブリーフィング</small></p>
-    </header>
+    <main class="container">
+        <header>
+            <h1>☀️ 朝のインサイト (2027年01月02日)</h1>
+            <p>北海道の未来を担う内定者のための毎朝のビジネス＆地域経済ブリーフィング</p>
+        </header>
 
-    <!-- 天気セクション -->
-    <article>
-      <header><strong>📍 道内の気象概況</strong></header>
-      <div class="grid">
-        <div>
-          <p style="margin: 0;"><strong>天気：</strong>小雪 ❄️</p>
-        </div>
-        <div>
-          <p style="margin: 0;"><strong>最高気温：</strong>0.79℃</p>
-        </div>
-        <div>
-          <p style="margin: 0;"><strong>最低気温：</strong>0.79℃</p>
-        </div>
-      </div>
-      <footer style="margin-top: 1rem; font-size: 0.85rem;">
-        ※元日の道内は気温がほぼ横ばいで推移し、路面凍結や積雪の恐れがあります。店舗巡回や年始の挨拶回り時は足元・運転に十分ご注意ください。
-      </footer>
-    </article>
+        <!-- 天気セクション -->
+        <article>
+            <header><strong>📍 道内の気象概況</strong></header>
+            <div class="weather-info">
+                <div class="weather-item"><strong>天気：</strong> 雲（曇天）</div>
+                <div class="weather-item"><strong>最高気温：</strong> -3.66℃</div>
+                <div class="weather-item"><strong>最低気温：</strong> -6.14℃</div>
+            </div>
+            <footer style="margin-top: 1rem; font-size: 0.875rem;">
+                真冬日が続いています。路面凍結や暖房需要のピークに伴うエネルギーコスト動向にも留意しましょう。
+            </footer>
+        </article>
 
-    <section>
-      <h2>厳選ビジネストピックス</h2>
+        <!-- ニュースセクション -->
+        <section class="news-section">
+            <h2>厳選ビジネストピックス</h2>
 
-      <!-- ニュース1: インフラ・建設工法 -->
-      <article>
-        <h3>駅のホーム柱、無溶接で耐震…JR西日本がボルト締め工法</h3>
-        <b>ロジカル要約</b>
-        <ul>
-          <li><strong>背景/経緯：</strong>鉄道インフラの老朽化が進む中、耐震補強工事における現場溶接作業は火気管理や有資格者の確保、終電後の限られた施工時間など多くの課題を抱えていた。</li>
-          <li><strong>事象：</strong>JR西日本が、駅ホームの柱耐震補強において溶接を行わずボルト締めのみで強度を確保する新工法を開発・実用化。</li>
-          <li><strong>結果/影響：</strong>作業時間の短縮、安全性向上、専門技能者不足の緩和を実現し、都市部・地方部双方での維持更新コスト削減に寄与する。</li>
-        </ul>
-        <b>地銀視点の深掘り</b>
-        <p>
-          北海道内の建設業・鉄骨加工業の取引先にとっても、厳冬期の屋外作業負荷軽減や人手不足への対応は死活問題です。こうした省力化・非溶接技術はJR北海道等の道内インフラ更新需要でも応用が期待されます。「現場の人手不足対策や新工法の導入動向」は、建設・土木系の中小企業経営者との対話において強い関心を引くテーマになります。設備資金や実証実験に伴う運転資金需要の兆候を捉えるきっかけにしましょう。
-        </p>
-        <a href="https://news.yahoo.co.jp/articles/519310868da3fdbdade025aebc7fcf36dcd3b66a?source=rss" role="button" class="outline">続きを読む</a>
-      </article>
+            <!-- 記事1 -->
+            <article>
+                <h3>自走ロボット開発…大成建設、屋内植栽の給水自動化</h3>
+                <b>ロジカル要約</b>
+                <ul>
+                    <li><strong>背景/経緯：</strong> ビル・商業施設内でのグリーンアメニティ需要が高まる一方、維持管理における給水作業は人手依存度が高くコストと労力が課題だった。</li>
+                    <li><strong>事象：</strong> 大成建設が屋内植栽への給水を完全自動化する自走式ロボットを開発。</li>
+                    <li><strong>結果/影響：</strong> 施設管理業務の省人化・省力化が進展し、人手不足に悩むビルメンテナンス業界の生産性向上が期待される。</li>
+                </ul>
+                <b>地銀視点の深掘り</b>
+                <p>
+                    道内でも深刻化する人手不足を背景に、施設管理や清掃、農業分野における自動化投資ニーズは極めて高い状況です。地元ゼネコンやビル管理会社を訪問した際、単純な省人化にとどまらず「作業環境改善による離職率低減」「DX推進による受注単価向上」といった視点で設備資金ニーズを提案・ヒアリングする格好の切り口になります。
+                </p>
+                <a href="https://news.yahoo.co.jp/articles/2bdf940dd9129051a576630ba31b305a95203f6f?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+            </article>
 
-      <!-- ニュース2: 地域ブランド・リテール -->
-      <article>
-        <h3>「色も形も大きさもかわいい」中川政七商店の“コロンと可愛いポーチ”ミニ財布がわりに使えて優秀！</h3>
-        <b>ロジカル要約</b>
-        <ul>
-          <li><strong>背景/経緯：</strong>キャッシュレス決済の普及により、小型財布や多目的ミニポーチなど「コンパクトかつ上質」なリテール製品への需要が定着。</li>
-          <li><strong>事象：</strong>奈良の老舗工芸企業である中川政七商店が、機能性とデザイン性を両立させたポーチを投入し、日常使いできるミニ財布としてSNSを中心に高い評価を獲得。</li>
-          <li><strong>結果/影響：</strong>伝統技術を現代の生活様式に合わせて再定義（リブランディング）することで、若年層からシニア層まで幅広い新規顧客層の開拓に成功。</li>
-        </ul>
-        <b>地銀視点の深掘り</b>
-        <p>
-          道内には木工、染織、革製品、陶芸など魅力的な伝統・地場産品を持つ中小メーカーが数多く存在します。中川政七商店の事例は「歴史や伝統をどう現代のライフスタイル（キャッシュレス化など）に翻訳して付加価値を高めるか」の格好のお手本です。ものづくり企業の社長との商談で「自社製品の現代版用途提案」や販路開拓（D2C・セレクトショップ展開）の話題として提供し、事業承継や新商品開発支援の対話につなげてください。
-        </p>
-        <a href="https://news.yahoo.co.jp/articles/6a98c6bd077d1ae756506428ebc5c3c7b16f1002?source=rss" role="button" class="outline">続きを読む</a>
-      </article>
+            <!-- 記事2 -->
+            <article>
+                <h3>「毎日食べたい」「想像の3倍デカい」びっくりドンキーの“絶品サイドメニュー3選”何度でも食べたくなる！</h3>
+                <b>ロジカル要約</b>
+                <ul>
+                    <li><strong>背景/経緯：</strong> 外食市場において客単価向上とリピート率確保が重要視される中、主菜以外のサイドメニュー戦略が注目されている。</li>
+                    <li><strong>事象：</strong> 札幌発祥のハンバーグレストラン「びっくりドンキー」のボリューム感あるサイドメニューがSNS等で高評価を獲得し話題化。</li>
+                    <li><strong>結果/影響：</strong> 単品利用だけでなく、サイドメニュー追加注文による客単価アップとブランドロイヤルティ向上を両立させている。</li>
+                </ul>
+                <b>地銀視点の深掘り</b>
+                <p>
+                    運営元のアレフ社は札幌市白石区に本社を置く道内屈指の優良企業です。外食・食品加工の取引先と面談する際、「看板商品＋クロスセルを誘発するサイドメニュー設計」という価格転嫁・粗利確保モデルは有益な示唆となります。お正月明けのカジュアルな雑談から、地元飲食チェーンの収益構造分析へと話を広げるアイスブレイクとして有効です。
+                </p>
+                <a href="https://news.yahoo.co.jp/articles/45aa41cd6fe4792a25c23d2cd9b6d239bad13031?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+            </article>
 
-      <!-- ニュース3: デジタルコマース・若手創業 -->
-      <article>
-        <h3>ライブ販売で年商1億円超…25歳の元現場監督がスニーカー再販で独立するまで</h3>
-        <b>ロジカル要約</b>
-        <ul>
-          <li><strong>背景/経緯：</strong>スマートフォンとSNSプラットフォームの普及により、既存の店舗網や流通チャネルを持たない個人でも、直接消費者に商品を訴求・販売できる環境が整った。</li>
-          <li><strong>事象：</strong>元現場監督の若手起業家が、スニーカー再販市場において「ライブコマース（配信を通じたリアルタイム販売）」を活用し、短期間で年商1億円規模の事業にスケールさせた。</li>
-          <li><strong>結果/影響：</strong>在庫回転率と顧客エンゲージメントを最大化する販売手法として、ニッチ市場におけるライブコマースの収益モデルが実証された。</li>
-        </ul>
-        <b>地銀視点の深掘り</b>
-        <p>
-          北海道の強みである「農水産物・加工食品」の外販や越境ECにおいて、ライブコマースは道内事業者が都市部・海外へダイレクトに販路を広げる強力な武器です。また、地元で新しいビジネスモデルを立ち上げる若手創業者への創業融資・ビジネスマッチング支援の視点としても非常に示唆的です。取引先の2代目・3代目の後継者層との面談で「SNSやライブ配信を活用した直接販売の可能性」を議論する際の格好の事例ネタとなります。
-        </p>
-        <a href="https://news.yahoo.co.jp/articles/1e778064c7454c700341cf31e63e74a0e122ff86?source=rss" role="button" class="outline">続きを読む</a>
-      </article>
-    </section>
-
-    <footer style="text-align: center; margin: 3rem 0 1rem;">
-      <small>&copy; 2027 Hokkaido Local Bank - New Employees Insight Briefing</small>
-    </footer>
-  </main>
+            <!-- 記事3 -->
+            <article>
+                <h3>1つの会社に長く勤めることの「隠れたリスク」…10年以上勤務し解雇された人々が直面した壁</h3>
+                <b>ロジカル要約</b>
+                <ul>
+                    <li><strong>背景/経緯：</strong> 世界的な産業構造転換と雇用の流動化が進み、終身雇用前提のキャリア形成にリスクが生じている。</li>
+                    <li><strong>事象：</strong> 1つの企業に10年以上在籍し社内特化型スキルしか持たない人材が、突然の解雇に直面した際に市場価値の乖離で再就職難に陥るケースが報告。</li>
+                    <li><strong>結果/影響：</strong> 汎用的なスキル（ポータブルスキル）の習得や継続的なリスキリングの重要性が改めて浮き彫りとなった。</li>
+                </ul>
+                <b>地銀視点の深掘り</b>
+                <p>
+                    これは私たち銀行員自身のキャリア自律だけでなく、地域中小企業の「人材定着・採用課題」にも直結します。地元企業支援において「従業員のリスキリング投資」や「外部人材の受け入れ体制整備」を提案する契機となります。また、自身の専門性（金融＋業界知見）を磨き、どの地域・企業からも求められる行員を目指す意識を内定期から持つことが重要です。
+                </p>
+                <a href="https://news.yahoo.co.jp/articles/d7cc5af4407f460ed1b3beb591fcdff418f7c6b4?source=rss" role="button" class="outline" target="_blank" rel="noopener noreferrer">続きを読む</a>
+            </article>
+        </section>
+    </main>
 </body>
 </html>
